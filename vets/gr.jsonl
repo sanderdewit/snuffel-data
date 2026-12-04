@@ -11,7 +11,7 @@
 {"id":"n10171324020","name":"Vet Clinic","lat":38.019152,"lon":23.756897,"phones":["121062567"],"since":"2026-11-24"}
 {"id":"n10225708555","name":"Θ. Λαζούρας","street":"Γαλατσίου 73","lat":38.015033,"lon":23.745689,"phones":["102915546"],"since":"2026-11-24"}
 {"id":"n10225723995","lat":37.996655,"lon":23.739308,"since":"2026-11-24"}
-{"id":"n10273269638","name":"Κτηνιατρική Κλινική Πλακεντία","lat":38.019421,"lon":23.838513,"phones":["106082308"],"site":"https://www.plakentiavet.gr/","siteFrom":"osm","emergency":"on_call","emergencyChecked":"2026-11-24","since":"2026-11-24"}
+{"id":"n10273269638","name":"Κτηνιατρική Κλινική Πλακεντία","lat":38.019421,"lon":23.838513,"phones":["106082308"],"site":"https://www.plakentiavet.gr/","siteFrom":"osm","emergency":"on_call","emergencyChecked":"2026-12-04","since":"2026-11-24"}
 {"id":"n10538932270","lat":37.980841,"lon":23.655551,"since":"2026-11-24"}
 {"id":"n10573117224","name":"Παπαϊωάννου","street":"Κονίτσης 1","lat":38.093574,"lon":23.823064,"phones":["106206673"],"site":"https://vets.com.gr/","siteFrom":"osm","hours":"Mo-Fr 10:00-14:00, 17:00-20:00","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n10594226248","name":"Παπαϊωάννου","lat":37.911615,"lon":23.753882,"phones":["109901655"],"site":"https://vets.com.gr","siteFrom":"osm","hours":"Mo-Fr 10:00-17:00; Sa 10:00-14:00","hoursFrom":"osm","since":"2026-11-24"}
@@ -22,11 +22,11 @@
 {"id":"n10860664541","name":"Κτηνιατρικό κέντρο Καλλονής","lat":39.229214,"lon":26.206827,"since":"2026-11-24"}
 {"id":"n10916549350","name":"Vet Care","lat":36.439361,"lon":28.233697,"since":"2026-11-24"}
 {"id":"n10949234082","lat":38.460296,"lon":23.600936,"since":"2026-11-24"}
-{"id":"n11027569578","name":"Κτηνιατρική Κλινική Μακρογκίκας Σύμος","street":"Παναγή Τσαλδάρη 8","postcode":"12132","city":"Περιστέρι","lat":38.008404,"lon":23.698557,"phones":["105722493"],"site":"https://www.makrogikas.gr/","siteFrom":"osm","hours":"Mo-Fr 09:00-13:30,17:00-20:00; Sa 10:00-13:00","hoursFrom":"ai","hoursUrl":"https://www.makrogikas.gr/","hoursHash":"4b8926363c2ddc65","hoursChecked":"2026-11-24","since":"2026-11-24"}
+{"id":"n11027569578","name":"Κτηνιατρική Κλινική Μακρογκίκας Σύμος","street":"Παναγή Τσαλδάρη 8","postcode":"12132","city":"Περιστέρι","lat":38.008404,"lon":23.698557,"phones":["105722493"],"site":"https://www.makrogikas.gr/","siteFrom":"osm","hours":"Mo-Fr 09:00-13:30,17:00-20:00; Sa 10:00-13:00","hoursFrom":"ai","hoursUrl":"https://www.makrogikas.gr/","hoursHash":"4b8926363c2ddc65","hoursChecked":"2026-12-04","since":"2026-11-24"}
 {"id":"n11117310179","lat":36.390671,"lon":25.439614,"since":"2026-11-24"}
 {"id":"n11181147725","lat":38.174315,"lon":20.485629,"since":"2026-11-24"}
 {"id":"n11222917739","name":"Μαρία Ντεβέ","lat":38.020278,"lon":23.678862,"since":"2026-11-24"}
-{"id":"n11400866108","name":"Pet Clinic","street":"Προξένου Κορομηλά 20","postcode":"54622","city":"Θεσσαλονίκη","lat":40.630624,"lon":22.943453,"site":"https://pet-clinic.gr/","siteFrom":"osm","hours":"Mo-Su 00:00-24:00","hoursFrom":"ai","hoursUrl":"https://pet-clinic.gr/","hoursHash":"20b84aa9bafce47d","hoursChecked":"2026-11-24","emergency":"on_call","emergencyChecked":"2026-11-24","since":"2026-11-24"}
+{"id":"n11400866108","name":"Pet Clinic","street":"Προξένου Κορομηλά 20","postcode":"54622","city":"Θεσσαλονίκη","lat":40.630624,"lon":22.943453,"site":"https://pet-clinic.gr/","siteFrom":"osm","hours":"Mo-Su 00:00-24:00","hoursFrom":"ai","hoursUrl":"https://pet-clinic.gr/","hoursHash":"20b84aa9bafce47d","hoursChecked":"2026-12-04","emergency":"on_call","emergencyChecked":"2026-12-04","since":"2026-11-24"}
 {"id":"n11565067363","name":"Ταγκλή Βασιλική","lat":37.834075,"lon":23.787067,"since":"2026-11-24"}
 {"id":"n11573629094","lat":37.932681,"lon":23.638152,"since":"2026-11-24"}
 {"id":"n11603063057","lat":37.932804,"lon":23.64496,"since":"2026-11-24"}
@@ -39,9 +39,9 @@
 {"id":"n12049843049","name":"Σαμολαδάς Γιάννης","lat":37.941784,"lon":23.765198,"hours":"Mo-Fr 10:00-13:30,05:30-20:30; Sa 10:30-14:00","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n12121666872","name":"Vet-Spot","lat":37.939196,"lon":23.73613,"since":"2026-11-24"}
 {"id":"n12125527801","name":"Λευκαδίτης Μενέλαος","lat":40.604369,"lon":22.959587,"since":"2026-11-24"}
-{"id":"n12142019493","name":"NP Vet","street":"Γεωργίου Παπανδρέου 66","postcode":"16451","city":"Αργυρούπολη","lat":37.918118,"lon":23.750761,"phones":["109934943"],"site":"https://npvet.gr/","siteFrom":"osm","hours":"Mo-Fr 10:00-20:00","hoursFrom":"ai","hoursUrl":"https://npvet.gr/","hoursHash":"e90d19e8c47d6304","hoursChecked":"2026-11-24","emergency":"on_call","emergencyPhone":"6944 4111 60","emergencyChecked":"2026-11-24","since":"2026-11-24"}
+{"id":"n12142019493","name":"NP Vet","street":"Γεωργίου Παπανδρέου 66","postcode":"16451","city":"Αργυρούπολη","lat":37.918118,"lon":23.750761,"phones":["109934943"],"site":"https://npvet.gr/","siteFrom":"osm","hours":"Mo-Fr 10:00-20:00","hoursFrom":"ai","hoursUrl":"https://npvet.gr/","hoursHash":"e90d19e8c47d6304","hoursChecked":"2026-12-04","emergency":"on_call","emergencyPhone":"6944 4111 60","emergencyChecked":"2026-12-04","since":"2026-11-24"}
 {"id":"n12228967967","name":"Pet+Vet","street":"Πέτρου Ράλλη 323","lat":37.967831,"lon":23.644688,"phones":["104907142"],"site":"https://www.petvet.com.gr/","siteFrom":"osm","hours":"Mo-Fr 08:30-21:30; Sa 08:30-19:30; Su 10:00-19:30","hoursFrom":"osm","since":"2026-11-24"}
-{"id":"n12351080391","name":"Animed","lat":40.302458,"lon":21.798935,"site":"https://animedkozani.gr/","siteFrom":"osm","hours":"Mo,Tu 09:30-14:30,18:00-21:00; We 09:30-14:30; Th,Fr 09:30-14:30,18:00-21:00; Sa 09:30-14:30","hoursFrom":"structured","hoursUrl":"https://animedkozani.gr/","hoursHash":"05b2ffca734d94a0","hoursChecked":"2026-11-24","since":"2026-11-24"}
+{"id":"n12351080391","name":"Animed","lat":40.302458,"lon":21.798935,"site":"https://animedkozani.gr/","siteFrom":"osm","hours":"Mo,Tu 09:30-14:30,18:00-21:00; We 09:30-14:30; Th,Fr 09:30-14:30,18:00-21:00; Sa 09:30-14:30","hoursFrom":"structured","hoursUrl":"https://animedkozani.gr/","hoursHash":"05b2ffca734d94a0","hoursChecked":"2026-12-04","since":"2026-11-24"}
 {"id":"n12464993243","name":"Κτηνιατρείο Χαλβατζής","lat":40.294343,"lon":21.784014,"phones":["461032062"],"since":"2026-11-24"}
 {"id":"n12468982155","name":"Ιατρείο μικρών ζώων","street":"Μάχης Αναλάτου 71","city":"Αθήνα","lat":37.953684,"lon":23.723101,"since":"2026-11-24"}
 {"id":"n12499010702","name":"Clinica Veterinaria","lat":35.32452,"lon":25.11582,"since":"2026-11-24"}
@@ -132,7 +132,7 @@
 {"id":"n3412405485","lat":38.971609,"lon":21.329967,"since":"2026-11-24"}
 {"id":"n3431782966","name":"Ιατρείο μικρών ζώων","lat":37.975303,"lon":23.766717,"since":"2026-11-24"}
 {"id":"n3453188462","name":"Ιατρείο μικρών ζώων","lat":37.930015,"lon":23.632496,"since":"2026-11-24"}
-{"id":"n3584192718","name":"Κτηνιατρικό Κέντρο Πειραιά","street":"Γρηγορίου Λαμπράκη 54-56","city":"Πειραιάς","lat":37.945052,"lon":23.653323,"phones":["110124251"],"site":"https://vetpiraeus.gr/","siteFrom":"osm","hours":"Mo-Fr 10:00-19:30; Sa 10:30-13:00","hoursFrom":"ai","hoursUrl":"https://vetpiraeus.gr/","hoursHash":"d19a3f549a770059","hoursChecked":"2026-11-24","emergency":"on_call","emergencyPhone":"+30 211-0124251","emergencyChecked":"2026-11-24","since":"2026-11-24"}
+{"id":"n3584192718","name":"Κτηνιατρικό Κέντρο Πειραιά","street":"Γρηγορίου Λαμπράκη 54-56","city":"Πειραιάς","lat":37.945052,"lon":23.653323,"phones":["110124251"],"site":"https://vetpiraeus.gr/","siteFrom":"osm","hours":"Mo-Fr 10:00-19:30; Sa 10:30-13:00","hoursFrom":"ai","hoursUrl":"https://vetpiraeus.gr/","hoursHash":"d19a3f549a770059","hoursChecked":"2026-12-04","emergency":"on_call","emergencyPhone":"+30 211-0124251","emergencyChecked":"2026-12-04","since":"2026-11-24"}
 {"id":"n3611241880","name":"Teddy's pet house Πλούμης","lat":38.39724,"lon":21.846706,"since":"2026-11-24"}
 {"id":"n3732386650","name":"Κτηνιατρικό κέντρο νέου Φαλήρου","city":"Πειραιάς","lat":37.946795,"lon":23.667232,"since":"2026-11-24"}
 {"id":"n3738891369","lat":40.577031,"lon":22.948393,"since":"2026-11-24"}
@@ -162,8 +162,8 @@
 {"id":"n4273099280","lat":37.082099,"lon":22.433538,"since":"2026-11-24"}
 {"id":"n4311180754","lat":40.629871,"lon":22.953223,"since":"2026-11-24"}
 {"id":"n4324848366","lat":37.670441,"lon":21.429135,"since":"2026-11-24"}
-{"id":"n4325927226","name":"Υγεία των ζώων","lat":37.935575,"lon":23.646787,"phones":["104523632"],"site":"https://www.ktiniatreio-peiraias.gr/","siteFrom":"osm","emergency":"on_call","emergencyChecked":"2026-11-24","since":"2026-11-24"}
-{"id":"n4350321533","name":"Κτηνιατρικό Κέντρο Περιστερίου","street":"Παναγή Τσαλδάρη 12","postcode":"12132","city":"Περιστέρι","lat":38.008942,"lon":23.698406,"phones":["105720761"],"site":"https://www.petvets.gr/","siteFrom":"osm","hours":"Mo-Fr 09:00-13:30,17:00-20:00; Sa 10:00-13:00","hoursFrom":"ai","hoursUrl":"https://www.petvets.gr/","hoursHash":"e76315334c567d83","hoursChecked":"2026-11-24","emergency":"on_call","emergencyPhone":"6977558945","emergencyChecked":"2026-11-24","since":"2026-11-24"}
+{"id":"n4325927226","name":"Υγεία των ζώων","lat":37.935575,"lon":23.646787,"phones":["104523632"],"site":"https://www.ktiniatreio-peiraias.gr/","siteFrom":"osm","emergency":"on_call","emergencyChecked":"2026-12-04","since":"2026-11-24"}
+{"id":"n4350321533","name":"Κτηνιατρικό Κέντρο Περιστερίου","street":"Παναγή Τσαλδάρη 12","postcode":"12132","city":"Περιστέρι","lat":38.008942,"lon":23.698406,"phones":["105720761"],"site":"https://www.petvets.gr/","siteFrom":"osm","hours":"Mo-Fr 09:00-13:30,17:00-20:00; Sa 10:00-13:00","hoursFrom":"ai","hoursUrl":"https://www.petvets.gr/","hoursHash":"e76315334c567d83","hoursChecked":"2026-12-04","emergency":"on_call","emergencyPhone":"6977558945","emergencyChecked":"2026-12-04","since":"2026-11-24"}
 {"id":"n4366313889","lat":37.482579,"lon":21.649468,"since":"2026-11-24"}
 {"id":"n4371101106","name":"Καντζιλέρη","lat":37.027466,"lon":22.113393,"since":"2026-11-24"}
 {"id":"n4384289125","name":"Παπαδοπούλου","lat":37.967161,"lon":23.755019,"since":"2026-11-24"}
@@ -198,7 +198,7 @@
 {"id":"n5265649742","name":"petvet24.gr","street":"Γαλατσίου 27","city":"Αθήνα","lat":38.015959,"lon":23.740274,"phones":["112141217"],"site":"Petvet24.gr","siteFrom":"osm","hours":"Mo,We 09:00-15:00; Tu,Th,Fr 09:00-20:30; Sa 09:00-15:00","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n5291738105","lat":38.370847,"lon":23.107988,"since":"2026-11-24"}
 {"id":"n5305234421","name":"Μίλτος Σβανιάς","lat":38.036486,"lon":23.675822,"since":"2026-11-24"}
-{"id":"n5359000721","name":"Κτηνιατρείο Βραυρώνος","street":"Βραυρώνος 65","lat":37.936145,"lon":24.01209,"phones":["294047271"],"site":"https://ktiniatreio-vravrona.gr/","siteFrom":"osm","hours":"Mo-Fr 09:00-13:00,17:00-21:00; Sa 09:00-13:00","hoursFrom":"ai","hoursUrl":"https://ktiniatreio-vravrona.gr/","hoursHash":"755131ee1f177082","hoursChecked":"2026-11-24","since":"2026-11-24"}
+{"id":"n5359000721","name":"Κτηνιατρείο Βραυρώνος","street":"Βραυρώνος 65","lat":37.936145,"lon":24.01209,"phones":["294047271"],"site":"https://ktiniatreio-vravrona.gr/","siteFrom":"osm","hours":"Mo-Fr 09:00-13:00,17:00-21:00; Sa 09:00-13:00","hoursFrom":"ai","hoursUrl":"https://ktiniatreio-vravrona.gr/","hoursHash":"755131ee1f177082","hoursChecked":"2026-12-04","since":"2026-11-24"}
 {"id":"n5403558766","lat":41.086394,"lon":23.548111,"since":"2026-11-24"}
 {"id":"n5430183500","street":"Σβορώνου 54","postcode":"601 33","city":"Κατερίνη","lat":40.275636,"lon":22.504043,"since":"2026-11-24"}
 {"id":"n5462683721","name":"Κτηνιατρικό Κέντρο","lat":38.00935,"lon":23.849486,"hours":"Mo-Fr 10:00-18:00; Sa 10:00-13:00","hoursFrom":"osm","since":"2026-11-24"}
@@ -297,7 +297,7 @@
 {"id":"w1416496161","name":"MY VET CLINIC / ΚΤΗΝΙΑΤΡΕΙΟ","street":"Thessalonikis 2","postcode":"632 00","city":"Νέα Μουδανιά","lat":40.247704,"lon":23.28198,"since":"2026-11-24"}
 {"id":"w1481071647","name":"ΑΓΡΟΤΙΚΟ ΚΤΗΝΙΑΤΡΕΙΟ ΚΟΠΑΝΑΚΙΟΥ","lat":37.285071,"lon":21.815447,"since":"2026-11-24"}
 {"id":"w1507656441","lat":37.252431,"lon":21.674288,"since":"2026-11-24"}
-{"id":"w1564571675","name":"Παπαϊωάννου","lat":37.895979,"lon":23.944734,"site":"https://www.vets.com.gr/νοσοκομειο-ζωων-μαρκοπουλο-2/","siteFrom":"osm","since":"2026-11-24"}
+{"id":"w1564571675","name":"Παπαϊωάννου","lat":37.895979,"lon":23.944734,"site":"https://www.vets.com.gr/νοσοκομειο-ζωων-μαρκοπουλο-2/","siteFrom":"osm","hours":"Mo-Fr 10:00-17:00; Sa 10:00-14:00","hoursFrom":"ai","hoursUrl":"https://www.vets.com.gr/νοσοκομειο-ζωων-μαρκοπουλο-2/","hoursHash":"784bd29e803ff090","hoursChecked":"2026-12-04","since":"2026-11-24"}
 {"id":"w217466882","name":"Δημόσιο Λυσσιατρείο","lat":37.983052,"lon":23.707327,"since":"2026-11-24"}
 {"id":"w274369432","lat":37.415119,"lon":24.951422,"since":"2026-11-24"}
 {"id":"w415761770","name":"ΚΛΙΝΙΚΉ ΜΙΚΡΩΝ ΖΏΩΝ","lat":38.015997,"lon":23.793093,"since":"2026-11-24"}

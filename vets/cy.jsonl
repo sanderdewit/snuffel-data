@@ -39,7 +39,7 @@
 {"id":"n5643136325","name":"Κτηνιατρική κλινική Δρ. Μιχάλης Α. Πελεκανής","street":"Kremastis Rodou 38","lat":34.675645,"lon":32.89428,"site":"http://www.pelekanisvetclinic.com","siteFrom":"osm","hours":"Mo-Fr 9:00-19:00; Sa 09:00-14:00; Su, PH off","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n5731202408","lat":35.365198,"lon":34.020897,"since":"2026-11-24"}
 {"id":"n6065573683","name":"John Pieroua","lat":34.694474,"lon":32.762684,"since":"2026-11-24"}
-{"id":"n6900773600","name":"Vets4Pets","street":"Digeni Akrita Avenue 49","city":"Nicosia","lat":35.166559,"lon":33.369812,"phones":["722260383"],"site":"http://vets4pets.com.cy/","siteFrom":"osm","hours":"Mo-Fr 09:00-19:00; Sa 09:00-13:00; Su 09:00-19:00","hoursFrom":"ai","hoursUrl":"http://vets4pets.com.cy/","hoursHash":"3f0ec6027e46e065","hoursChecked":"2026-11-24","since":"2026-11-24"}
+{"id":"n6900773600","name":"Vets4Pets","street":"Digeni Akrita Avenue 49","city":"Nicosia","lat":35.166559,"lon":33.369812,"phones":["722260383"],"site":"http://vets4pets.com.cy/","siteFrom":"osm","hours":"Mo-Fr 09:00-19:00; Sa 09:00-13:00; Su 09:00-19:00","hoursFrom":"ai","hoursUrl":"http://vets4pets.com.cy/","hoursHash":"3f0ec6027e46e065","hoursChecked":"2026-12-04","since":"2026-11-24"}
 {"id":"n7123129485","lat":35.029332,"lon":32.418904,"since":"2026-11-24"}
 {"id":"n9042433555","name":"Anima vet clinic","lat":35.146602,"lon":33.332232,"since":"2026-11-24"}
 {"id":"n9520231243","name":"VetCure","lat":34.692683,"lon":33.05586,"since":"2026-11-24"}

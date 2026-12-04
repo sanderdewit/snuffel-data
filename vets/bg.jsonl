@@ -100,7 +100,7 @@
 {"id":"n2575617594","name":"Зооландия","street":"Стоил Войвода 3","lat":42.689297,"lon":23.363571,"site":"http://www.zoolandia.hit.bg/","siteFrom":"osm","hours":"Mo-Fr 09:30-20:00; Sa,Su 10:00-14:00","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n2578803127","lat":42.621315,"lon":25.39626,"since":"2026-11-24"}
 {"id":"n2582255617","name":"Вива Вет","lat":43.571058,"lon":27.825331,"since":"2026-11-24"}
-{"id":"n2625787718","name":"Ветеринарен център \"ХомеоВет\"","street":"Хисаря 1","lat":42.705454,"lon":23.293837,"site":"https://homeovet.bg/","siteFrom":"osm","hours":"Mo-Tu 10:00-19:00; Th-Fr 10:00-19:00; Sa 10:00-14:00","hoursFrom":"ai","hoursUrl":"https://homeovet.bg/","hoursHash":"82735ee2eb735515","hoursChecked":"2026-11-24","since":"2026-11-24"}
+{"id":"n2625787718","name":"Ветеринарен център \"ХомеоВет\"","street":"Хисаря 1","lat":42.705454,"lon":23.293837,"site":"https://homeovet.bg/","siteFrom":"osm","hours":"Mo-Tu 10:00-19:00; Th-Fr 10:00-19:00; Sa 10:00-14:00","hoursFrom":"ai","hoursUrl":"https://homeovet.bg/","hoursHash":"82735ee2eb735515","hoursChecked":"2026-12-04","since":"2026-11-24"}
 {"id":"n2683406508","name":"Любимец 13","lat":43.849694,"lon":25.956981,"since":"2026-11-24"}
 {"id":"n2691309443","name":"ССВЕТ","lat":43.590241,"lon":27.854643,"since":"2026-11-24"}
 {"id":"n292521858","name":"Ветеринарен кабинет","lat":42.719711,"lon":23.260348,"site":"http://www.bgbusinesscatalog.com/%D0%B7%D0%B4%D1%80%D0%B0%D0%B2%D0%B5%D0%BE%D0%BF%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B5-%D0%B8-%D0%BC%D0%B5%D0%B4%D0%B8%D1%86%D0%B8%D0%BD%D0%B0/%D0%B2%D0%B5%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B0%D1%80%D0%BD%D0%B8-%D0%BB%D0%B5%D","siteFrom":"osm","since":"2026-11-24"}
@@ -116,7 +116,7 @@
 {"id":"n3904552564","name":"Д-р Дулитъл","city":"Бургас","lat":42.495457,"lon":27.463317,"since":"2026-11-24"}
 {"id":"n3926938331","name":"Ветеринарна клиника Вита-Вет","street":"Македония 15","postcode":"5300","city":"Габрово","lat":42.867382,"lon":25.315539,"hours":"Mo-Fr 08:30 - 19:00; Sa,Su 09:00 - 14:00","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n4026954965","lat":42.620653,"lon":25.391555,"since":"2026-11-24"}
-{"id":"n4061128758","name":"Ветеринарна клиника Карлово Триовет","street":"В. Караиванов 81","postcode":"4300","city":"Карлово","lat":42.633011,"lon":24.80386,"phones":["889320990"],"site":"https://triovet.bg/","siteFrom":"osm","hours":"Mo-Fr 08:00-19:00; Sa 08:00-18:00; Su 09:00-17:00","hoursFrom":"ai","hoursUrl":"https://triovet.bg/","hoursHash":"5ac2d549f65b3e10","hoursChecked":"2026-11-24","since":"2026-11-24"}
+{"id":"n4061128758","name":"Ветеринарна клиника Карлово Триовет","street":"В. Караиванов 81","postcode":"4300","city":"Карлово","lat":42.633011,"lon":24.80386,"phones":["889320990"],"site":"https://triovet.bg/","siteFrom":"osm","hours":"Mo-Fr 08:00-19:00; Sa 08:00-18:00; Su 09:00-17:00","hoursFrom":"ai","hoursUrl":"https://triovet.bg/","hoursHash":"5ac2d549f65b3e10","hoursChecked":"2026-12-04","since":"2026-11-24"}
 {"id":"n4102346579","name":"Викрито","lat":42.655938,"lon":23.265213,"site":"http://vikrito.com/","siteFrom":"osm","since":"2026-11-24"}
 {"id":"n4144435185","lat":43.348584,"lon":26.219981,"since":"2026-11-24"}
 {"id":"n4178229728","name":"Ветеринарен кабинет ПримаВет – Варна ЕООД","lat":43.22568,"lon":28.000172,"phones":["952985886","897585265","897014699","883424721"],"site":"https://primavetvarna.com/","siteFrom":"osm","hours":"Mo-Sa 09:30-19:00; Su 09:30-15:30","hoursFrom":"osm","since":"2026-11-24"}

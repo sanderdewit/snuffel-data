@@ -47,7 +47,7 @@
 {"id":"n12527881724","name":"Vet LM","lat":48.186672,"lon":17.725574,"hours":"Mo,We,Fr 09:00-18:00; Tu,Th 09:00-15:30; Sa 09:00-12:00","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n12545046059","name":"Veterinárna ambulancia - Okoličné","lat":49.076249,"lon":19.646659,"phones":["944416987"],"hours":"Mo-Fr 08:30-12:00,13:00-17:00; We 13:00-15:00; Sa 09:00-12:00","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n12598114179","name":"Mackovet","lat":48.100949,"lon":19.249109,"since":"2026-11-24"}
-{"id":"n12770268690","name":"Royal Vet","street":"Štefana Fidlíka 1529","postcode":"917 01","city":"Trnava","lat":48.392111,"lon":17.595979,"site":"https://royalvet.sk/","siteFrom":"osm","hours":"Mo-Fr 09:00-12:00,14:00-16:00","hoursFrom":"ai","hoursUrl":"https://royalvet.sk/","hoursHash":"a74dc716dd2e6ec1","hoursChecked":"2026-11-24","since":"2026-11-24"}
+{"id":"n12770268690","name":"Royal Vet","street":"Štefana Fidlíka 1529","postcode":"917 01","city":"Trnava","lat":48.392111,"lon":17.595979,"site":"https://royalvet.sk/","siteFrom":"osm","hours":"Mo-Fr 09:00-12:00,14:00-16:00","hoursFrom":"ai","hoursUrl":"https://royalvet.sk/","hoursHash":"a74dc716dd2e6ec1","hoursChecked":"2026-12-04","since":"2026-11-24"}
 {"id":"n1293534774","name":"Veterinárny lekár Ľubomír Pavlík","lat":48.308174,"lon":18.120107,"since":"2026-11-24"}
 {"id":"n12971746464","name":"MVDr. Magda Dienešová","lat":49.236916,"lon":18.738874,"since":"2026-11-24"}
 {"id":"n12985471120","name":"Veterinarna ambulancia Dr. Pavol Čech","street":"Heyrovského 12","postcode":"841 03","city":"Bratislava","lat":48.196378,"lon":17.046707,"since":"2026-11-24"}
@@ -104,7 +104,7 @@
 {"id":"n1808974943","name":"Veterinárna klinika pre malé zvieratá","lat":48.107283,"lon":17.109545,"phones":["263839305"],"hours":"Mo-Fr 09:00-19:00; Sa 09:00-12:00","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n1813648584","name":"MyVet","lat":48.885614,"lon":18.032136,"since":"2026-11-24"}
 {"id":"n1835805428","lat":48.439802,"lon":17.609332,"since":"2026-11-24"}
-{"id":"n1845795591","name":"Veterinárna poliklinika EUVET","lat":48.182609,"lon":17.045758,"site":"https://www.euvet.sk/","siteFrom":"osm","since":"2026-11-24"}
+{"id":"n1845795591","name":"Veterinárna poliklinika EUVET","lat":48.182609,"lon":17.045758,"site":"https://www.euvet.sk/","siteFrom":"osm","since":"2026-11-24","gone":"2026-12-04"}
 {"id":"n1870669499","lat":48.722216,"lon":21.23166,"since":"2026-11-24"}
 {"id":"n1885090750","lat":48.609332,"lon":18.337341,"phones":["903244874"],"site":"www.vetprax.sk","siteFrom":"osm","hours":"Mo-Fr 09:00-12:00,15:00-18:00; Sa 09:00-12:00","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n1900995893","lat":48.151427,"lon":17.168379,"since":"2026-11-24"}
@@ -133,10 +133,10 @@
 {"id":"n2957705156","name":"Vet","lat":48.127176,"lon":17.099673,"phones":["908129010"],"site":"https://www.vetpetrzalka.sk/","siteFrom":"osm","hours":"Mo-Th 08:00-11:00,15:00-19:00; Fr 08:00-11:00","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n2962760068","street":"Kováčska","postcode":"044 25","city":"Medzev","lat":48.698675,"lon":20.895967,"phones":["554663410"],"since":"2026-11-24"}
 {"id":"n2972050035","name":"Veterinárna ambulancia","lat":48.716862,"lon":17.12143,"phones":["908797270"],"site":"https://www.veterinagbely.sk/","siteFrom":"osm","hours":"Mo-Fr 09:00-12:00,13:00-16:00; Sa 09:00-12:00","hoursFrom":"osm","since":"2026-11-24"}
-{"id":"n2972608909","name":"MVDr. Švagrík","lat":48.216992,"lon":18.609901,"site":"http://www.veterina-levice.sk/","siteFrom":"osm","hours":"Mo-Fr 10:00-12:00,15:00-17:00; Sa 10:00-12:00","hoursFrom":"ai","hoursUrl":"http://www.veterina-levice.sk/","hoursHash":"cecbccd772849bad","hoursChecked":"2026-11-24","since":"2026-11-24"}
+{"id":"n2972608909","name":"MVDr. Švagrík","lat":48.216992,"lon":18.609901,"site":"http://www.veterina-levice.sk/","siteFrom":"osm","hours":"Mo-Fr 10:00-12:00,15:00-17:00; Sa 10:00-12:00","hoursFrom":"ai","hoursUrl":"http://www.veterina-levice.sk/","hoursHash":"cecbccd772849bad","hoursChecked":"2026-12-04","since":"2026-11-24"}
 {"id":"n302726107","name":"Veterinárna poliklinika Sibra","lat":48.144029,"lon":17.094814,"since":"2026-11-24"}
 {"id":"n3080191086","name":"Animal Centrum","lat":48.755377,"lon":21.921891,"since":"2026-11-24"}
-{"id":"n3081599601","name":"Veterinárna ambulancia","street":"Herlianska 45","city":"Bratislava","lat":48.159812,"lon":17.155661,"site":"http://www.veterinarkocur.sk/","siteFrom":"osm","hours":"Mo 11:00-18:00; Tu 10:00-18:00; We 14:00-18:00; Th 10:00-18:00; Fr 11:00-18:00; Sa 10:00-12:00","hoursFrom":"structured","hoursUrl":"http://www.veterinarkocur.sk/","hoursHash":"d4220c6c05209e88","hoursChecked":"2026-11-24","since":"2026-11-24"}
+{"id":"n3081599601","name":"Veterinárna ambulancia","street":"Herlianska 45","city":"Bratislava","lat":48.159812,"lon":17.155661,"site":"http://www.veterinarkocur.sk/","siteFrom":"osm","hours":"Mo 11:00-18:00; Tu 10:00-18:00; We 14:00-18:00; Th 10:00-18:00; Fr 11:00-18:00; Sa 10:00-12:00","hoursFrom":"structured","hoursUrl":"http://www.veterinarkocur.sk/","hoursHash":"d4220c6c05209e88","hoursChecked":"2026-12-04","since":"2026-11-24"}
 {"id":"n3110242575","name":"Pet Vet","lat":48.111155,"lon":17.126252,"phones":["262412496"],"site":"https://www.petvet.sk/","siteFrom":"osm","hours":"Mo,We,Fr 09:00-19:00; Tu,Th 07:30-18:00; Sa 09:00-12:00","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n3113606767","name":"MVDr.Radoslav Rigler","lat":48.272465,"lon":17.028394,"phones":["902359790"],"site":"https://www.rigler.sk/","siteFrom":"osm","since":"2026-11-24"}
 {"id":"n3205101164","lat":49.080305,"lon":19.624265,"since":"2026-11-24"}
@@ -148,7 +148,7 @@
 {"id":"n3614945832","name":"Petservis","street":"Rudohorská 14","postcode":"97411","city":"Banská Bystrica","lat":48.758933,"lon":19.167299,"hours":"Mo-Fr 09:00-19:00","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n3633258488","name":"Slon","lat":48.711393,"lon":21.250144,"since":"2026-11-24"}
 {"id":"n3633258490","name":"Cassovet","lat":48.720719,"lon":21.214963,"phones":["556435848"],"site":"https://www.cassovet.sk/","siteFrom":"osm","hours":"Mo-Fr 08:00-18:00; Sa-Su 09:00-16:00","hoursFrom":"osm","since":"2026-11-24"}
-{"id":"n366686073","name":"MVDr. Ľuboš Macháč","street":"Vrbovská cesta 14","postcode":"921 01","city":"Piešťany","lat":48.591394,"lon":17.817387,"site":"https://www.doktorzvierat.sk/","siteFrom":"osm","emergency":"on_call","emergencyPhone":"0905 455 931","emergencyChecked":"2026-11-24","since":"2026-11-24"}
+{"id":"n366686073","name":"MVDr. Ľuboš Macháč","street":"Vrbovská cesta 14","postcode":"921 01","city":"Piešťany","lat":48.591394,"lon":17.817387,"site":"https://www.doktorzvierat.sk/","siteFrom":"osm","hours":"Mo-Th 09:00-18:00; Fr 09:00-17:00; Sa 09:00-12:00","hoursFrom":"ai","hoursUrl":"https://www.doktorzvierat.sk/","hoursHash":"c4e74515a05eb537","hoursChecked":"2026-12-04","emergency":"on_call","emergencyPhone":"0905 455 931","emergencyChecked":"2026-12-04","since":"2026-11-24"}
 {"id":"n3668115825","name":"Vetguard - veterinárna klinika","lat":48.678765,"lon":17.355509,"site":"http://vetguard.sk","siteFrom":"osm","since":"2026-11-24"}
 {"id":"n3679556822","lat":47.76088,"lon":18.114617,"hours":"Mo-Fr 16:00-17:00","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n3680872057","lat":48.208077,"lon":19.347182,"since":"2026-11-24"}
@@ -238,7 +238,7 @@
 {"id":"n9107625333","name":"DoRaVet","lat":48.292689,"lon":18.561242,"phones":["910232191"],"site":"https://doravet.sk/","siteFrom":"osm","hours":"Mo-Th 08:30-16:30; Fr 08:30-18:00; Sa 09:00-14:00; PH off","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n9140810126","name":"Veterinárna ambulancia L&L","lat":48.995802,"lon":21.230057,"phones":["905789244"],"site":"https://veterina-ambulancia.business.site/","siteFrom":"osm","since":"2026-11-24"}
 {"id":"n9140810127","name":"Veterinárna poliklinika Tábor","lat":48.992563,"lon":21.251896,"phones":["905341107"],"site":"https://veterinapresov.sk","siteFrom":"osm","hours":"Mo-Fr 08:00-18:00; Sa 08:00-12:00","hoursFrom":"osm","since":"2026-11-24"}
-{"id":"n9436785524","name":"Veterinár","lat":49.063138,"lon":18.323741,"site":"https://www.vetkom.sk/","siteFrom":"osm","emergency":"on_call","emergencyChecked":"2026-11-24","since":"2026-11-24"}
+{"id":"n9436785524","name":"Veterinár","lat":49.063138,"lon":18.323741,"site":"https://www.vetkom.sk/","siteFrom":"osm","emergency":"on_call","emergencyChecked":"2026-12-04","since":"2026-11-24"}
 {"id":"n9442380762","name":"Miroslav Kakuta MVDr.","lat":48.938726,"lon":21.919493,"since":"2026-11-24"}
 {"id":"n964956324","name":"MVDR. Ondriašová","lat":48.629732,"lon":18.383134,"since":"2026-11-24"}
 {"id":"n9866797798","name":"Veterinárna ambulancia PK VET","lat":48.936222,"lon":18.148169,"phones":["903067190"],"site":"https://www.facebook.com/PKVet/","siteFrom":"osm","hours":"Mo-Fr 09:00-12:00,14:00-17:30, Sa-Su \"Please make a reservation by phone.\"; PH off","hoursFrom":"osm","since":"2026-11-24"}
@@ -252,7 +252,7 @@
 {"id":"w1303224506","lat":49.165804,"lon":20.285985,"hours":"Mo-Fr 09:00-11:00,17:00-18:00","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"w138807648","name":"Veterinárna klinika LapVet","street":"705","postcode":"85106","city":"Bratislava","lat":48.098535,"lon":17.106769,"hours":"Mo-Fr 08:00-17:00; Sa 09:00-12:00","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"w1394912413","name":"Klinika Slon","lat":48.69904,"lon":21.231515,"phones":["948975948"],"site":"https://www.klinikaslon.sk/","siteFrom":"osm","hours":"Mo-Fr 08:00-19:00; Sa 09:00-12:00","hoursFrom":"osm","since":"2026-11-24"}
-{"id":"w147542176","street":"Hlavná 379/11","postcode":"90031","city":"Stupava","lat":48.27555,"lon":17.032425,"phones":["905407442"],"site":"http://veterina-stupava.sk/","siteFrom":"osm","hours":"Mo-We 15:00-19:00; Th 09:00-12:00; Fr 15:00-19:00; Sa 09:00-12:00","hoursFrom":"ai","hoursUrl":"http://veterina-stupava.sk/","hoursHash":"24b1a5db13bacb5a","hoursChecked":"2026-11-24","since":"2026-11-24"}
+{"id":"w147542176","street":"Hlavná 379/11","postcode":"90031","city":"Stupava","lat":48.27555,"lon":17.032425,"phones":["905407442"],"site":"http://veterina-stupava.sk/","siteFrom":"osm","hours":"Mo-We 15:00-19:00; Th 09:00-12:00; Fr 15:00-19:00; Sa 09:00-12:00","hoursFrom":"ai","hoursUrl":"http://veterina-stupava.sk/","hoursHash":"24b1a5db13bacb5a","hoursChecked":"2026-12-04","since":"2026-11-24"}
 {"id":"w159173857","street":"Žilinská 801/28","postcode":"01701","city":"Považská Bystrica","lat":49.124998,"lon":18.46494,"since":"2026-11-24"}
 {"id":"w168727896","name":"Veterinárna ambulancia a poradňa pre poruchy správania","street":"Táborská 1667/36","postcode":"04001","city":"Košice","lat":48.709205,"lon":21.249148,"hours":"\"Na objednávku\"","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"w170446273","street":"Novoveská 5397/9","postcode":"841 07","city":"Bratislava","lat":48.211141,"lon":16.97475,"since":"2026-11-24"}
@@ -260,7 +260,7 @@
 {"id":"w218428124","street":"33","postcode":"08201","city":"Drienovská Nová Ves","lat":48.89889,"lon":21.244262,"since":"2026-11-24"}
 {"id":"w279571262","street":"Svätokrížske námestie 2837/30","postcode":"96501","city":"Žiar nad Hronom","lat":48.585065,"lon":18.857273,"since":"2026-11-24"}
 {"id":"w281998687","name":"Veterinárna nemocnica Bennett","street":"Lamačská cesta 6754/53","postcode":"841 03","city":"Bratislava","lat":48.180941,"lon":17.055837,"since":"2026-11-24"}
-{"id":"w319001016","name":"Veterinárna klinika SOLIVET","street":"Kutuzovova 13760/9A","postcode":"08005","city":"Prešov","lat":48.981363,"lon":21.271422,"phones":["512703100"],"site":"https://www.solivet.sk/","siteFrom":"osm","hours":"Mo-Fr 09:00-11:00,15:00-20:00; Sa 08:00-12:00","hoursFrom":"ai","hoursUrl":"https://www.solivet.sk/","hoursHash":"d17d931e6b7ec706","hoursChecked":"2026-11-24","since":"2026-11-24"}
+{"id":"w319001016","name":"Veterinárna klinika SOLIVET","street":"Kutuzovova 13760/9A","postcode":"08005","city":"Prešov","lat":48.981363,"lon":21.271422,"phones":["512703100"],"site":"https://www.solivet.sk/","siteFrom":"osm","hours":"Mo-Fr 09:00-11:00,15:00-20:00; Sa 08:00-12:00","hoursFrom":"ai","hoursUrl":"https://www.solivet.sk/","hoursHash":"daeb977b6343dc28","hoursChecked":"2026-12-04","since":"2026-11-24"}
 {"id":"w319001755","name":"Veterinárna poliklinika PLUTOVET Sekčov","street":"Ľ. Podjavorinskej 7213/1A","postcode":"08005","city":"Prešov","lat":48.978482,"lon":21.26433,"phones":["905527759"],"site":"http://www.plutovet.sk","siteFrom":"osm","hours":"Mo-Fr 09:00-18:00; Sa 09:00-12:00","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"w321475487","name":"Regionálna veterinárna a potravinová správa v Martine","city":"Martin","lat":49.083548,"lon":18.919126,"since":"2026-11-24"}
 {"id":"w323395141","name":"Animal Reproduction centre - Veterinár","street":"753","postcode":"90086","city":"Budmerice","lat":48.352933,"lon":17.407017,"site":"https://www.arcslovakia.com/","siteFrom":"osm","hours":"Mo-Su 05:00-22:00","hoursFrom":"osm","since":"2026-11-24"}

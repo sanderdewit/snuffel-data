@@ -45,8 +45,8 @@
 {"id":"n11177373030","name":"Звірополіс","lat":50.453514,"lon":30.587895,"phones":["442903357"],"site":"https://zpolis.com.ua/","siteFrom":"osm","hours":"24/7","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n11179443303","lat":48.224334,"lon":32.205281,"since":"2026-11-24"}
 {"id":"n11216256061","name":"Animal Clinic","lat":50.420377,"lon":30.545144,"hours":"Mo-Su 09:00-22:00","hoursFrom":"osm","since":"2026-11-24"}
-{"id":"n11219543789","name":"Кузя","street":"Валентинівська вулиця 29Б","lat":50.013748,"lon":36.340737,"site":"https://vetclinic.kh.ua/","siteFrom":"osm","hours":"Mo-Su 09:00-20:00","hoursFrom":"ai","hoursUrl":"https://vetclinic.kh.ua/","hoursHash":"f1102e3eb9dc195a","hoursChecked":"2026-11-24","since":"2026-11-24"}
-{"id":"n11227257437","name":"VetMedico","lat":49.559363,"lon":25.623434,"site":"https://vetmedico.te.ua","siteFrom":"osm","since":"2026-11-24"}
+{"id":"n11219543789","name":"Кузя","street":"Валентинівська вулиця 29Б","lat":50.013748,"lon":36.340737,"site":"https://vetclinic.kh.ua/","siteFrom":"osm","hours":"Mo-Su 09:00-20:00","hoursFrom":"ai","hoursUrl":"https://vetclinic.kh.ua/","hoursHash":"f1102e3eb9dc195a","hoursChecked":"2026-12-04","since":"2026-11-24"}
+{"id":"n11227257437","name":"VetMedico","lat":49.559363,"lon":25.623434,"site":"https://vetmedico.te.ua","siteFrom":"osm","hours":"Mo-Su 08:00-20:00","hoursFrom":"ai","hoursUrl":"https://vetmedico.te.ua","hoursHash":"a828580001b24974","hoursChecked":"2026-12-04","since":"2026-11-24"}
 {"id":"n11237779837","name":"Добрий господар","lat":49.375173,"lon":35.442387,"since":"2026-11-24"}
 {"id":"n11238376115","name":"Ветцентр","lat":48.494508,"lon":35.041936,"since":"2026-11-24"}
 {"id":"n11250815675","name":"АртВет","lat":50.420296,"lon":30.518673,"since":"2026-11-24"}
@@ -64,7 +64,7 @@
 {"id":"n11499112284","name":"Pet Life","lat":46.443771,"lon":30.743631,"since":"2026-11-24"}
 {"id":"n11597789767","name":"Ветклініка \"ВетДопомога\" Харківській філіал","street":"Харківська вулиця 9/1","postcode":"40034","city":"Sumy","lat":50.9029,"lon":34.813856,"phones":["962847482"],"site":"https://vet.sumy.ua/","siteFrom":"osm","hours":"Mo-Su 08:00-20:00","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n11610453969","name":"Ветлайф","street":"вулиця Гвардійців-Широнінців 73є","postcode":"61144","lat":50.022326,"lon":36.348194,"phones":["966921456"],"hours":"Su-Sa 09:00-18:00","hoursFrom":"osm","since":"2026-11-24"}
-{"id":"n11627081221","name":"Ветеринарна допомога","street":"Любецька вулиця 80","postcode":"14021","lat":51.510147,"lon":31.255757,"since":"2026-11-24"}
+{"id":"n11627081221","name":"Ветеринарна допомога","lat":51.510147,"lon":31.255757,"since":"2026-11-24"}
 {"id":"n11644738945","name":"Університетська ветеринарна клініка","lat":46.44135,"lon":30.732069,"since":"2026-11-24"}
 {"id":"n11656938723","name":"Masik","lat":50.391533,"lon":30.626125,"site":"zoomasik.com.ua","siteFrom":"osm","hours":"Mo-Su 09:00-21:00","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n1174028836","lat":48.512698,"lon":34.988945,"since":"2026-11-24"}
@@ -81,12 +81,12 @@
 {"id":"n11973707915","name":"Добродій","lat":49.433519,"lon":27.015745,"phones":["737000595"],"hours":"Mo-Sa 09:00-19:00","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n11989649611","name":"Собака -барабака","lat":48.501333,"lon":32.242767,"since":"2026-11-24"}
 {"id":"n12047220325","name":"Новавет","lat":49.416516,"lon":26.970032,"since":"2026-11-24"}
-{"id":"n12169865410","name":"HAB vet","street":"Велика Житомирська вулиця 30","postcode":"01001","lat":50.455359,"lon":30.510348,"site":"https://hab.vet","siteFrom":"osm","hours":"Mo-Su 09:00-20:00","hoursFrom":"ai","hoursUrl":"https://hab.vet","hoursHash":"3be50a62583bf1fa","hoursChecked":"2026-11-24","since":"2026-11-24"}
+{"id":"n12169865410","name":"HAB vet","street":"Велика Житомирська вулиця 30","postcode":"01001","lat":50.455359,"lon":30.510348,"site":"https://hab.vet","siteFrom":"osm","hours":"Mo-Su 09:00-20:00","hoursFrom":"structured","hoursUrl":"https://hab.vet","hoursHash":"4a96ed987986c08a","hoursChecked":"2026-12-04","since":"2026-11-24"}
 {"id":"n12234351356","name":"Зоополіс","lat":49.219553,"lon":28.425908,"phones":["732553540"],"site":"https://www.zoopolisvet.com","siteFrom":"osm","hours":"Mo-Sa 09:00-19:00; Su 10:00-18:00","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n12240707416","lat":48.066549,"lon":37.963023,"since":"2026-11-24"}
 {"id":"n12241879501","name":"Діскавері","street":"проспект Науки 105-Б","lat":48.429933,"lon":35.04099,"phones":["676434747"],"site":"https://www.disco.vet/","siteFrom":"osm","hours":"Mo-Su 08:00-20:00","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n12253497463","name":"KyivVetPodil","lat":50.464671,"lon":30.509328,"hours":"24/7","hoursFrom":"osm","since":"2026-11-24"}
-{"id":"n1225402794","name":"Друг","lat":50.395986,"lon":30.643019,"site":"https://www.vetdrug.com.ua/","siteFrom":"osm","hours":"24/7","hoursFrom":"ai","hoursUrl":"https://www.vetdrug.com.ua/","hoursHash":"92bc6683121fb356","hoursChecked":"2026-11-24","emergency":"on_call","emergencyChecked":"2026-11-24","since":"2026-11-24"}
+{"id":"n1225402794","name":"Друг","lat":50.395986,"lon":30.643019,"site":"https://www.vetdrug.com.ua/","siteFrom":"osm","hours":"24/7","hoursFrom":"ai","hoursUrl":"https://www.vetdrug.com.ua/","hoursHash":"92bc6683121fb356","hoursChecked":"2026-12-04","emergency":"on_call","emergencyChecked":"2026-12-04","since":"2026-11-24"}
 {"id":"n12299250127","name":"2ЛайфВет","lat":50.456393,"lon":30.594744,"phones":["931406856"],"site":"https://www.2lifevet.kiev.ua","siteFrom":"osm","hours":"Mo-Su 09:00-19:00","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n12350527941","name":"VetHelp","street":"вулиця Академіка Павлова 307","lat":50.017972,"lon":36.329193,"since":"2026-11-24"}
 {"id":"n1238095708","name":"Диагностический центр ветереринарной медицины","lat":44.602533,"lon":33.517147,"since":"2026-11-24"}
@@ -124,7 +124,7 @@
 {"id":"n13042976801","name":"ВетМакс","street":"вулиця Петра Калнишевського 7","lat":50.522034,"lon":30.463293,"since":"2026-11-24"}
 {"id":"n13200969662","name":"Zоодруг","lat":49.712752,"lon":37.610533,"since":"2026-11-24"}
 {"id":"n13328295901","lat":46.563505,"lon":30.782543,"since":"2026-11-24"}
-{"id":"n13363580656","name":"ВетЕксперт","street":"вулиця Гвардійців-Широнінців 45","lat":50.009003,"lon":36.334601,"site":"https://vetexpert.com.ua/uk","siteFrom":"osm","hours":"Mo-Th 09:00-19:00; Fr 11:00-19:00; Sa-Su 09:00-19:00","hoursFrom":"ai","hoursUrl":"https://vetexpert.com.ua/uk","hoursHash":"7d59797305a45163","hoursChecked":"2026-11-24","since":"2026-11-24"}
+{"id":"n13363580656","name":"ВетЕксперт","street":"вулиця Гвардійців-Широнінців 45","lat":50.009003,"lon":36.334601,"site":"https://vetexpert.com.ua/uk","siteFrom":"osm","hours":"Mo-Th 09:00-19:00; Fr 11:00-19:00; Sa-Su 09:00-19:00","hoursFrom":"ai","hoursUrl":"https://vetexpert.com.ua/uk","hoursHash":"7d59797305a45163","hoursChecked":"2026-12-04","since":"2026-11-24"}
 {"id":"n13369808409","name":"Веткабинет","lat":44.880858,"lon":34.043777,"since":"2026-11-24"}
 {"id":"n13391527087","name":"GAF grooming","street":"вулиця Василя Симоненка 30-А","postcode":"07400","lat":50.515614,"lon":30.776024,"since":"2026-11-24"}
 {"id":"n13421297594","name":"Ветклініка Ветаптека ФОП Щербакова В. Ю.","street":"вулиця Данилевського 30","lat":50.009693,"lon":36.222922,"since":"2026-11-24"}
@@ -161,7 +161,7 @@
 {"id":"n14018595303","name":"Ветеринарная клиника \"Хатико\"","street":"улица Астана Кесаева 3","lat":44.584187,"lon":33.454508,"hours":"Th-Mo 13:00-23:00; Tu-We off","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n14020083422","name":"Pussy Cat","street":"вулиця Олександра Олеся 21","lat":50.030865,"lon":36.224975,"phones":["664969269"],"since":"2026-11-24"}
 {"id":"n14023556350","name":"Zoopatrul","lat":50.513009,"lon":30.503867,"since":"2026-11-24"}
-{"id":"n14070038335","name":"Ветеринарна клініка \"ПАНДА\"","lat":48.46423,"lon":35.031548,"site":"https://vet-panda.com.ua/health-check","siteFrom":"osm","hours":"Mo-Su 09:00-19:00","hoursFrom":"structured","hoursUrl":"https://vet-panda.com.ua/health-check","hoursHash":"edeb3de0c7c52220","hoursChecked":"2026-11-24","since":"2026-11-24"}
+{"id":"n14070038335","name":"Ветеринарна клініка \"ПАНДА\"","lat":48.46423,"lon":35.031548,"site":"https://vet-panda.com.ua/health-check","siteFrom":"osm","hours":"Mo-Su 09:00-19:00","hoursFrom":"structured","hoursUrl":"https://vet-panda.com.ua/health-check","hoursHash":"7f74ca9f2f5c9909","hoursChecked":"2026-12-04","since":"2026-11-24"}
 {"id":"n14073616020","name":"VetFamily","street":"вулиця Історична","lat":47.889966,"lon":35.160687,"since":"2026-11-24"}
 {"id":"n14097348611","name":"Ветеринарний центр (колишня ветеринарна клініка \"Багіра\")","street":"вулиця Олександра Мацієвського 17","lat":51.486013,"lon":31.280863,"phones":["930128028"],"hours":"Mo-Fr 09:00-18:00; Sa 09:00-15:00","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n14101009604","name":"Вет Аптека \"Добродій\"","street":"Kniahynyn Street 44","lat":48.936101,"lon":24.709425,"hours":"Mo-Su 09:00-20:00","hoursFrom":"osm","since":"2026-11-24"}
@@ -174,11 +174,12 @@
 {"id":"n14203258840","name":"Аріша","street":"Гончарівський бульвар 12/5","lat":49.986004,"lon":36.212962,"phones":["506048116"],"since":"2026-11-24"}
 {"id":"n14214444272","name":"VetCare","street":"вулиця Небесної Сотні 54","postcode":"39600","lat":49.07313,"lon":33.407942,"phones":["954942318"],"site":"https://www.instagram.com/vetcare_clinic_kr","siteFrom":"osm","hours":"Mo,Tu 08:00-19:00; We,Th,Fr 08:00-18:00; Sa 10:00-18:00; Su 10:00-15:00","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n14246388038","name":"Региональная государственная ветеринарная лаборатория Республики Крым","street":"улица Островского 9","city":"Симферополь","lat":44.962084,"lon":34.114138,"since":"2026-11-24"}
-{"id":"n14246413501","name":"Зверополіс","street":"вулиця Січових Стрільців 28-А","postcode":"04053","lat":50.45673,"lon":30.497795,"phones":["442903357"],"site":"https://zpolis.com.ua/clinics/veterinarna-klinika-zviropolis-na-sichovyh-striltsiv/","siteFrom":"osm","hours":"24/7","hoursFrom":"structured","hoursUrl":"https://zpolis.com.ua/clinics/veterinarna-klinika-zviropolis-na-sichovyh-striltsiv/","hoursHash":"82b761c90e94e51b","hoursChecked":"2026-11-24","emergency":"on_call","emergencyChecked":"2026-11-24","since":"2026-11-24"}
+{"id":"n14246413501","name":"Зверополіс","street":"вулиця Січових Стрільців 28-А","postcode":"04053","lat":50.45673,"lon":30.497795,"phones":["442903357"],"site":"https://zpolis.com.ua/clinics/veterinarna-klinika-zviropolis-na-sichovyh-striltsiv/","siteFrom":"osm","hours":"24/7","hoursFrom":"structured","hoursUrl":"https://zpolis.com.ua/clinics/veterinarna-klinika-zviropolis-na-sichovyh-striltsiv/","hoursHash":"82b761c90e94e51b","hoursChecked":"2026-12-04","emergency":"on_call","emergencyChecked":"2026-12-04","since":"2026-11-24"}
 {"id":"n14257049302","name":"ВетМедик","street":"вулиця Данила Галицького 19","postcode":"35603","lat":50.418339,"lon":25.735174,"phones":["732070206"],"site":"https://instagram.com/vet_medyk","siteFrom":"osm","hours":"Mo-Su 09:00-18:00","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n14356020416","name":"Ветеринарна аптека","street":"Кульпарківська 93/2","lat":49.821972,"lon":23.991176,"phones":["979359373"],"hours":"Mo-Sa 09:00-20:00; Su 11:00-17:00","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n14365231038","name":"Леопольд","lat":49.226023,"lon":28.407561,"since":"2026-11-24"}
 {"id":"n1440549005","name":"Втеринарна аптека","lat":47.878736,"lon":33.368027,"since":"2026-11-24"}
+{"id":"n14427779501","name":"Білий Пес","lat":49.347583,"lon":23.502285,"phones":["971623636"],"hours":"Mo-Fr 9:00-18:00","hoursFrom":"osm","since":"2026-12-04"}
 {"id":"n1560521069","name":"Ветеринарна допомога vet.ua","lat":50.386664,"lon":30.366224,"since":"2026-11-24"}
 {"id":"n1575662337","name":"Триовет","lat":48.404861,"lon":35.005654,"phones":["984197577"],"site":"https://triovet.dp.ua/","siteFrom":"osm","since":"2026-11-24"}
 {"id":"n1583648884","name":"Ветцентр","lat":49.56401,"lon":34.512763,"hours":"09:00-19:00","hoursFrom":"osm","since":"2026-11-24"}
@@ -187,7 +188,7 @@
 {"id":"n1673193981","name":"Амбулаторія ветеринарної медицини \"Макс\"","lat":47.783109,"lon":35.179661,"phones":["612896232"],"since":"2026-11-24"}
 {"id":"n1703598192","name":"Ветеринарна клініка \"rasS-Vet\"","lat":49.986379,"lon":36.353248,"phones":["506690058"],"hours":"Mo-Fr 09:00-18:00, Sa 10:00-13:00","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n1711617733","name":"Status Vet","lat":49.949555,"lon":36.305125,"since":"2026-11-24"}
-{"id":"n1711938053","name":"Велика Ведмедиця","lat":50.424699,"lon":30.513582,"phones":["445228707"],"site":"https://vetbm.kiev.ua/","siteFrom":"osm","emergency":"on_call","emergencyChecked":"2026-11-24","since":"2026-11-24"}
+{"id":"n1711938053","name":"Велика Ведмедиця","lat":50.424699,"lon":30.513582,"phones":["445228707"],"site":"https://vetbm.kiev.ua/","siteFrom":"osm","emergency":"on_call","emergencyChecked":"2026-12-04","since":"2026-11-24"}
 {"id":"n1726138888","lat":48.902932,"lon":37.026531,"since":"2026-11-24"}
 {"id":"n1740602613","name":"Ветеринарна аптека \"Медвет\"","lat":49.350832,"lon":23.50859,"phones":["324422233"],"since":"2026-11-24"}
 {"id":"n1742790704","name":"Ветклініка Айболить","lat":48.532122,"lon":25.044975,"since":"2026-11-24"}
@@ -198,7 +199,7 @@
 {"id":"n1802632990","name":"Ветаптека","lat":50.948769,"lon":30.875945,"since":"2026-11-24"}
 {"id":"n1802633241","name":"Ветеринарна лікарня","lat":50.945173,"lon":30.873537,"since":"2026-11-24"}
 {"id":"n1821274929","name":"Будь здоров","lat":49.985003,"lon":36.364883,"since":"2026-11-24"}
-{"id":"n1821323657","name":"Айболіт","lat":50.029647,"lon":36.339372,"site":"http://www.aybolit.com.ua/","siteFrom":"osm","hours":"Mo-Sa 09:10-18:00; Su 09:10-16:00","hoursFrom":"ai","hoursUrl":"http://www.aybolit.com.ua/","hoursHash":"4553a5114f88e9c3","hoursChecked":"2026-11-24","since":"2026-11-24"}
+{"id":"n1821323657","name":"Айболіт","lat":50.029647,"lon":36.339372,"site":"http://www.aybolit.com.ua/","siteFrom":"osm","hours":"Mo-Fr 09:10-18:00; Sa-Su 09:10-16:00","hoursFrom":"ai","hoursUrl":"http://www.aybolit.com.ua/","hoursHash":"d5b05a93927068ae","hoursChecked":"2026-12-04","since":"2026-11-24"}
 {"id":"n1821325814","name":"Айболит","street":"Проспект победы 64-А","lat":50.064878,"lon":36.209619,"site":"http://www.aybolit.com.ua/","siteFrom":"osm","hours":"Mo-Sa 09:10-18:00; Su 09:10-16:00","hoursFrom":"ai","hoursUrl":"http://www.aybolit.com.ua/","hoursHash":"4553a5114f88e9c3","hoursChecked":"2026-11-24","since":"2026-11-24"}
 {"id":"n1821357881","name":"Лапушка","lat":50.002744,"lon":36.340499,"since":"2026-11-24"}
 {"id":"n1826073144","lat":49.494005,"lon":29.24919,"since":"2026-11-24"}
@@ -244,9 +245,9 @@
 {"id":"n2828779719","name":"Дог","lat":47.973838,"lon":33.435613,"hours":"09:00-18:00","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n2828779799","lat":47.973501,"lon":33.437431,"hours":"09:00-18:00","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n2830013626","name":"Ветеринарная клиника СОВА","lat":44.913873,"lon":34.083466,"since":"2026-11-24"}
-{"id":"n2870192354","name":"Ескулап","lat":50.037091,"lon":36.235766,"site":"http://esculap-vet.com.ua","siteFrom":"osm","hours":"Mo-Su 09:00-20:00","hoursFrom":"ai","hoursUrl":"http://esculap-vet.com.ua","hoursHash":"5a66c8d0a567e96c","hoursChecked":"2026-11-24","since":"2026-11-24"}
+{"id":"n2870192354","name":"Ескулап","lat":50.037091,"lon":36.235766,"site":"http://esculap-vet.com.ua","siteFrom":"osm","hours":"Mo-Su 09:00-20:00","hoursFrom":"ai","hoursUrl":"http://esculap-vet.com.ua","hoursHash":"5a66c8d0a567e96c","hoursChecked":"2026-12-04","since":"2026-11-24"}
 {"id":"n2870192356","lat":50.03333,"lon":36.226982,"since":"2026-11-24"}
-{"id":"n2910408002","name":"Алден Вет","lat":50.435222,"lon":30.51334,"phones":["442891999","954250435"],"site":"https://aldenvet.ua/clinic/antonovicha/","siteFrom":"osm","since":"2026-11-24"}
+{"id":"n2910408002","name":"Алден Вет","lat":50.435222,"lon":30.51334,"phones":["442891999","954250435"],"site":"https://aldenvet.ua/clinic/antonovicha/","siteFrom":"osm","emergency":"on_call","emergencyPhone":"0 800 351 088","emergencyChecked":"2026-12-04","since":"2026-11-24"}
 {"id":"n2928962036","lat":48.26161,"lon":25.926766,"since":"2026-11-24"}
 {"id":"n2960080325","lat":49.810538,"lon":30.110492,"since":"2026-11-24"}
 {"id":"n2980566648","lat":50.053841,"lon":37.386264,"since":"2026-11-24"}
@@ -275,7 +276,7 @@
 {"id":"n3692863199","lat":50.473768,"lon":30.341061,"since":"2026-11-24"}
 {"id":"n3696684544","name":"Ветеринарна аптека","lat":49.655091,"lon":23.486951,"since":"2026-11-24"}
 {"id":"n3700916865","name":"Ветлікарня","lat":51.047062,"lon":31.890748,"hours":"Mo-Fr 08:00-17:00; Sa,Su 08:00-12:00","hoursFrom":"osm","since":"2026-11-24"}
-{"id":"n3703215425","name":"Фауна сервіс","lat":50.436896,"lon":30.508693,"site":"https://fauna-servis.ua/","siteFrom":"osm","hours":"Mo-Su 09:00-21:00","hoursFrom":"ai","hoursUrl":"https://fauna-servis.ua/","hoursHash":"d350994426769171","hoursChecked":"2026-11-24","since":"2026-11-24"}
+{"id":"n3703215425","name":"Фауна сервіс","lat":50.436896,"lon":30.508693,"site":"https://fauna-servis.ua/","siteFrom":"osm","hours":"Mo-Su 09:00-21:00","hoursFrom":"ai","hoursUrl":"https://fauna-servis.ua/","hoursHash":"d350994426769171","hoursChecked":"2026-12-04","since":"2026-11-24"}
 {"id":"n3727421056","name":"Ветеринарна дільниця","lat":49.052028,"lon":23.035462,"since":"2026-11-24"}
 {"id":"n3733549843","name":"Ветеринарна клініка «Зоосвіт»","street":"вулиця Лесі Українки 33-А","lat":50.388027,"lon":30.370927,"since":"2026-11-24"}
 {"id":"n3748798337","name":"Ветцентр доктора Брежнева","lat":48.736706,"lon":37.583513,"since":"2026-11-24"}
@@ -385,7 +386,7 @@
 {"id":"n4421804088","lat":51.488119,"lon":31.300044,"since":"2026-11-24"}
 {"id":"n4423498389","lat":44.596831,"lon":33.563744,"since":"2026-11-24"}
 {"id":"n4423853689","lat":48.130675,"lon":38.967597,"since":"2026-11-24"}
-{"id":"n4427484191","name":"TerraVet","street":"вулиця 23 Серпня 59","lat":50.034889,"lon":36.228623,"phones":["509274617"],"site":"https://terra.vet/","siteFrom":"osm","hours":"Mo,Tu,We,Th,Fr,Sa,Su 09:00-17:00","hoursFrom":"structured","hoursUrl":"https://terra.vet/","hoursHash":"ad81d20466e36371","hoursChecked":"2026-11-24","since":"2026-11-24"}
+{"id":"n4427484191","name":"TerraVet","street":"вулиця 23 Серпня 59","lat":50.034889,"lon":36.228623,"phones":["509274617"],"site":"https://terra.vet/","siteFrom":"osm","hours":"Mo,Tu,We,Th,Fr,Sa,Su 09:00-17:00","hoursFrom":"structured","hoursUrl":"https://terra.vet/","hoursHash":"ad81d20466e36371","hoursChecked":"2026-12-04","since":"2026-11-24"}
 {"id":"n4429044941","name":"Dr. Vet","lat":49.785808,"lon":30.157259,"phones":["684643234","994007538"],"hours":"08:30-20:00","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n4435080690","lat":48.005745,"lon":37.769379,"since":"2026-11-24"}
 {"id":"n4446305389","name":"Алден-вет","street":"проспект Валерія Лобановського 10","lat":50.421531,"lon":30.467971,"phones":["442884095"],"site":"https://www.aldenvet.ua/","siteFrom":"osm","hours":"24/7","hoursFrom":"osm","since":"2026-11-24"}
@@ -617,7 +618,7 @@
 {"id":"n7334922683","lat":49.833511,"lon":23.990948,"hours":"Mo-Fr 10:00-19:00; Sa 10:00-17:00","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n7357137005","name":"Зоодоктор","street":"Киевская улица 77/4","postcode":"295034","city":"Симферополь","lat":44.959344,"lon":34.109754,"phones":["788697874"],"hours":"Mo-Su 08:30-19:30","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n7467730612","name":"Кіт Пес","lat":49.187483,"lon":31.890216,"hours":"Mo,We-Fr 09:00-19:00; Sa 09:00-17:00; Su 09:00-15:00","hoursFrom":"osm","since":"2026-11-24"}
-{"id":"n7508647441","name":"Зоодоктор","street":"Київська вулиця 60а","postcode":"08700","lat":50.116704,"lon":30.635469,"since":"2026-11-24"}
+{"id":"n7508647441","name":"Зоодоктор","street":"Київська вулиця 60-А","postcode":"08700","lat":50.116704,"lon":30.635469,"since":"2026-11-24"}
 {"id":"n7569189302","name":"Ветеринарна аптека «Шиншилка»","street":"Фонвізіна вулиця 20","lat":49.939161,"lon":36.271031,"site":"https://shinshilka.com.ua/","siteFrom":"osm","since":"2026-11-24"}
 {"id":"n7575236092","name":"Animal Vet","street":"Карбишева вулиця","lat":46.667088,"lon":32.611828,"phones":["994903429"],"hours":"Mo-Sa 09:00-18:00","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n7604818288","name":"Vip","lat":49.583489,"lon":34.582397,"hours":"24/7","hoursFrom":"osm","since":"2026-11-24"}
@@ -695,7 +696,7 @@
 {"id":"n9281625627","name":"Велес Vet","street":"Південна вулиця 70","lat":46.948995,"lon":32.041093,"since":"2026-11-24"}
 {"id":"n9289536491","name":"Веткоробок аптека клиника","lat":50.092437,"lon":36.125782,"hours":"Mo-Su 10:00-19:00","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n9292029513","name":"Умка","street":"Новомостицька вулиця 2","lat":50.499908,"lon":30.440035,"since":"2026-11-24"}
-{"id":"n9301161577","name":"Друзі ВЕТ","street":"1","lat":50.262501,"lon":28.645588,"site":"https://druzivet.com.ua/","siteFrom":"osm","hours":"Mo-Fr 08:00-20:00; Sa-Su 09:00-18:00","hoursFrom":"structured","hoursUrl":"https://druzivet.com.ua/","hoursHash":"784025a88b8671a3","hoursChecked":"2026-11-24","since":"2026-11-24"}
+{"id":"n9301161577","name":"Друзі ВЕТ","street":"1","lat":50.262501,"lon":28.645588,"site":"https://druzivet.com.ua/","siteFrom":"osm","hours":"Mo-Fr 08:00-20:00; Sa-Su 09:00-18:00","hoursFrom":"structured","hoursUrl":"https://druzivet.com.ua/","hoursHash":"784025a88b8671a3","hoursChecked":"2026-12-04","since":"2026-11-24"}
 {"id":"n9310274420","name":"Три коти","lat":48.576778,"lon":39.387675,"phones":["991311215","721010238"],"hours":"Mo-Fr 09:00-17:00; Sa-Su 09:00-15:00","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n9330375256","name":"Панда","lat":49.421039,"lon":32.10359,"since":"2026-11-24"}
 {"id":"n9342077510","name":"Vet-House","lat":50.389265,"lon":30.465946,"since":"2026-11-24"}
@@ -719,10 +720,10 @@
 {"id":"n9703077977","name":"Алден-Вет","lat":49.81572,"lon":23.983984,"since":"2026-11-24"}
 {"id":"n9734328977","name":"Вінні Пух","lat":50.003811,"lon":36.363684,"since":"2026-11-24"}
 {"id":"n9751614856","name":"Ветеринарний пункт","lat":48.617774,"lon":22.299193,"since":"2026-11-24"}
-{"id":"n9791907517","name":"Світ Тварин","lat":49.23809,"lon":31.881949,"site":"http://klinika-svit-tvarun.blogspot.com","siteFrom":"osm","hours":"Tu-Fr 09:00-18:00; Sa-Su 09:00-15:00","hoursFrom":"ai","hoursUrl":"http://klinika-svit-tvarun.blogspot.com","hoursHash":"9bbf2ec504f44cb7","hoursChecked":"2026-11-24","since":"2026-11-24"}
+{"id":"n9791907517","name":"Світ Тварин","lat":49.23809,"lon":31.881949,"site":"http://klinika-svit-tvarun.blogspot.com","siteFrom":"osm","hours":"Tu-Fr 09:00-18:00; Sa-Su 09:00-15:00","hoursFrom":"ai","hoursUrl":"http://klinika-svit-tvarun.blogspot.com","hoursHash":"9bbf2ec504f44cb7","hoursChecked":"2026-12-04","since":"2026-11-24"}
 {"id":"n9796161654","name":"Ветеринарний сервіс","street":"Великотирновська вулиця 35/1","lat":49.587624,"lon":34.491577,"hours":"Mo-Fr 09:00-19:00; Sa,Su 09:00-15:00","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n9797923747","lat":45.284403,"lon":36.40944,"phones":["780028961"],"hours":"Mo-Fr 08:00-17:30; Sa, Su 09:00-14:30","hoursFrom":"osm","since":"2026-11-24"}
-{"id":"n9848528717","name":"Vet.Praxis","lat":50.282125,"lon":28.619939,"site":"http://vetpraxis.com.ua/","siteFrom":"osm","hours":"Tu-Sa 10:00-17:00; Su 11:00-17:00","hoursFrom":"ai","hoursUrl":"http://vetpraxis.com.ua/","hoursHash":"12e0dc465ab56063","hoursChecked":"2026-11-24","since":"2026-11-24"}
+{"id":"n9848528717","name":"Vet.Praxis","lat":50.282125,"lon":28.619939,"site":"http://vetpraxis.com.ua/","siteFrom":"osm","hours":"Tu-Sa 10:00-17:00; Su 11:00-17:00","hoursFrom":"structured","hoursUrl":"http://vetpraxis.com.ua/","hoursHash":"33737adcc472f46b","hoursChecked":"2026-12-04","since":"2026-11-24"}
 {"id":"n9850381449","name":"Ветеринарний аптечний кіоск","lat":48.857485,"lon":36.547186,"since":"2026-11-24"}
 {"id":"n9869836027","name":"UniVet","lat":48.42124,"lon":35.051479,"site":"http://cdc.dsau.dp.ua/","siteFrom":"osm","hours":"Mo-Fr 09:30-18:00; Sa,Su 09:30-16:00","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n9887710024","name":"ВетЕксперт","lat":47.780258,"lon":35.182182,"since":"2026-11-24"}
@@ -752,7 +753,7 @@
 {"id":"w1112533508","name":"Ексвет","street":"проспект Князя Ярослава Мудрого 21-А","lat":46.39785,"lon":30.716744,"since":"2026-11-24"}
 {"id":"w1113183738","name":"Ветлікарня","lat":48.960164,"lon":32.244966,"since":"2026-11-24"}
 {"id":"w1117273813","name":"Державна дільниця ветеринарної медицини","street":"Шкільна вулиця","postcode":"68321","lat":45.635898,"lon":29.229979,"since":"2026-11-24"}
-{"id":"w112024151","name":"Чернігівська державна лікарня ветеринарної медицини","street":"180","lat":51.523334,"lon":31.311063,"since":"2026-11-24"}
+{"id":"w112024151","name":"Чернігівська державна лікарня ветеринарної медицини","street":"проспект Михайла Грушевського 180","postcode":"14034","lat":51.523334,"lon":31.311063,"phones":["462952914"],"site":"https://dpsscn.gov.ua/","siteFrom":"osm","hours":"Mo-Th 08:00-13:00,14:00-17:00; Fr 08:00-13:00,14:00-16:00; Sa-Su 09:00-13:00","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"w112052771","street":"Ковальська вулиця 129","lat":46.953777,"lon":32.010497,"since":"2026-11-24"}
 {"id":"w112264743","name":"Чернігівська районна державна лікарня ветеринарної медицини","street":"Громадська вулиця 34","lat":51.515817,"lon":31.269545,"since":"2026-11-24"}
 {"id":"w112831736","name":"Ветеринарна Клініка","street":"вулиця Карпатської Січі 20-А","lat":50.405497,"lon":30.496617,"since":"2026-11-24"}
@@ -828,7 +829,7 @@
 {"id":"w229345281","name":"Ветеринарна лікарня","lat":49.530888,"lon":29.951175,"since":"2026-11-24"}
 {"id":"w231644830","street":"Могилевская улица 16","lat":44.597241,"lon":33.564193,"since":"2026-11-24"}
 {"id":"w232303935","lat":47.752224,"lon":38.021647,"since":"2026-11-24"}
-{"id":"w233824275","name":"Міський центр утримання тварин","lat":49.897581,"lon":36.283225,"phones":["577517330"],"site":"http://www.animals.kharkov.ua","siteFrom":"osm","hours":"Mo-Su 09:00-17:00","hoursFrom":"ai","hoursUrl":"http://www.animals.kharkov.ua","hoursHash":"f31e27cd4ab21ed3","hoursChecked":"2026-11-24","since":"2026-11-24"}
+{"id":"w233824275","name":"Міський центр утримання тварин","lat":49.897581,"lon":36.283225,"phones":["577517330"],"site":"http://www.animals.kharkov.ua","siteFrom":"osm","hours":"Mo-Su 09:00-17:00","hoursFrom":"ai","hoursUrl":"http://www.animals.kharkov.ua","hoursHash":"f31e27cd4ab21ed3","hoursChecked":"2026-12-04","since":"2026-11-24"}
 {"id":"w235866806","name":"Клініка ветеринарної медицини на Васильківській","street":"Васильківська вулиця 16","lat":50.39651,"lon":30.500875,"phones":["445036796"],"since":"2026-11-24"}
 {"id":"w236882722","name":"Аптека ветеринарної медицини","street":"15","lat":49.594881,"lon":27.615354,"since":"2026-11-24"}
 {"id":"w239585625","name":"Районна ветлабораторія","lat":50.508566,"lon":30.774177,"phones":["459451192"],"since":"2026-11-24"}
@@ -952,7 +953,7 @@
 {"id":"w651994927","name":"Сумська районна державна лікарня ветеринарної медицини","street":"Пантелеймонівська вулиця 8","lat":50.899291,"lon":34.769411,"since":"2026-11-24"}
 {"id":"w654060982","lat":48.436631,"lon":26.49952,"since":"2026-11-24"}
 {"id":"w654060983","name":"Клініка будинок 2","lat":48.436881,"lon":26.499306,"since":"2026-11-24"}
-{"id":"w671155346","name":"Айболит","street":"вулиця Михайла Драгоманова 29а","lat":48.730565,"lon":30.213576,"phones":["977240345"],"since":"2026-11-24"}
+{"id":"w671155346","name":"Айболит","street":"вулиця Михайла Драгоманова 29-А","lat":48.730565,"lon":30.213576,"phones":["977240345"],"since":"2026-11-24"}
 {"id":"w671666606","lat":50.021286,"lon":33.010062,"since":"2026-11-24"}
 {"id":"w672347806","lat":50.472469,"lon":27.698132,"since":"2026-11-24"}
 {"id":"w679020500","name":"Дунаєвецька районна ветлікарня","street":"27","postcode":"32400","lat":48.888231,"lon":26.85479,"since":"2026-11-24"}

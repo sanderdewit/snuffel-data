@@ -16,6 +16,7 @@
 {"id":"n13996009080","name":"Sapica","lat":44.843477,"lon":17.225952,"since":"2026-11-24"}
 {"id":"n14012677401","lat":43.791112,"lon":19.295604,"since":"2026-11-24"}
 {"id":"n14067148563","name":"Novavet Brčko","lat":44.874474,"lon":18.816371,"since":"2026-11-24"}
+{"id":"n14444141341","name":"Veterinarska stanica dr. Imširević","lat":44.77046,"lon":16.645185,"since":"2026-12-04"}
 {"id":"n1759620153","name":"Veterinarski fakultet","lat":43.8523,"lon":18.38002,"since":"2026-11-24"}
 {"id":"n1787904677","lat":44.984055,"lon":17.904744,"since":"2026-11-24"}
 {"id":"n1787905652","name":"Tatić veterinar","lat":44.98291,"lon":17.911928,"since":"2026-11-24"}
@@ -97,4 +98,4 @@
 {"id":"w750719965","name":"Rudić","lat":44.432128,"lon":17.035231,"hours":"24/7","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"w753437108","name":"Veterinarska stanica Goražde","street":"Ibrahima Popovića","postcode":"73000","city":"Goražde","lat":43.659056,"lon":18.970279,"since":"2026-11-24"}
 {"id":"w845709270","name":"Veterinarska ambulanta","street":"Crkvina","postcode":"76239","city":"Crkvina","lat":45.032373,"lon":18.43663,"hours":"Mo-Sa 08:00-15:00","hoursFrom":"osm","since":"2026-11-24"}
-{"id":"w977414150","name":"JP Veterinarska stanica","lat":45.18027,"lon":15.80948,"site":"https://velikakladusa.gov.ba/javne-ustanove-i-preduzeca/jp-veterinarska-stanica/","siteFrom":"osm","emergency":"on_call","emergencyPhone":"062 016 212","emergencyChecked":"2026-11-24","since":"2026-11-24"}
+{"id":"w977414150","name":"JP Veterinarska stanica","lat":45.18027,"lon":15.80948,"site":"https://velikakladusa.gov.ba/javne-ustanove-i-preduzeca/jp-veterinarska-stanica/","siteFrom":"osm","emergency":"on_call","emergencyPhone":"062 016 212","emergencyChecked":"2026-12-04","since":"2026-11-24"}

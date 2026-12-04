@@ -39,7 +39,7 @@
 {"id":"n13045866576","lat":45.077466,"lon":20.180025,"since":"2026-11-24"}
 {"id":"n13070940501","name":"Beba","lat":43.146468,"lon":20.521369,"hours":"Mo-Fr 08:00-17:00; Sa 09:00-16:00; Su 10:00-13:00","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n13077495164","name":"Марјанов","lat":44.845744,"lon":20.404278,"phones":["163239880"],"since":"2026-11-24"}
-{"id":"n13083796257","name":"Делић","lat":44.819307,"lon":20.421693,"site":"https://www.delic.co.rs/","siteFrom":"osm","hours":"Mo-Fr 10:00-20:00; Sa 10:00-13:00","hoursFrom":"ai","hoursUrl":"https://www.delic.co.rs/","hoursHash":"4a82a1f2c39a5aa9","hoursChecked":"2026-11-24","since":"2026-11-24"}
+{"id":"n13083796257","name":"Делић","lat":44.819307,"lon":20.421693,"site":"https://www.delic.co.rs/","siteFrom":"osm","hours":"Mo-Fr 10:00-20:00; Sa 10:00-13:00","hoursFrom":"ai","hoursUrl":"https://www.delic.co.rs/","hoursHash":"4a82a1f2c39a5aa9","hoursChecked":"2026-12-04","since":"2026-11-24"}
 {"id":"n13084861498","name":"Nada Arađan","street":"Његошева 56","postcode":"11000","city":"Београд","lat":44.801348,"lon":20.471867,"phones":["603708408"],"hours":"Mo-Fr 10:00-14:00; Sa 10:00-13:00; Su off","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n13141856180","name":"Ветеринар","street":"Трг Паје Кујунџића 2a","lat":46.09035,"lon":19.673848,"phones":["124671060","124539229"],"site":"https://veterinarsubotica.rs/","siteFrom":"osm","hours":"Mo-Fr 07:00-19:00; Sa 07:00-14:00; Su 08:00-11:00","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n13152338204","name":"Наш ветеринар","lat":44.254911,"lon":20.079165,"since":"2026-11-24"}
@@ -67,7 +67,7 @@
 {"id":"n13932029763","name":"Vet med 037","lat":43.583525,"lon":21.315165,"phones":["614279743"],"hours":"Mo-Fr 07:30-20:00; Sa 09:00-17:00","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n13943933974","name":"Врх","lat":42.554506,"lon":21.901036,"hours":"Mo-Fr 08:30-20:00; Sa 07:30-15:30; Su off","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n13978561887","name":"BeGood","lat":43.857597,"lon":19.83571,"since":"2026-11-24"}
-{"id":"n14062044047","name":"PetSpot","lat":44.803669,"lon":20.45207,"since":"2026-11-24"}
+{"id":"n14062044047","name":"PetSpot","lat":44.803669,"lon":20.45207,"hours":"Mo-Sa 09:00-21:00; Su 09:00-17:00","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n14081165002","name":"Veterinarska ambulanta Kaluđerica","street":"Двадесетог октобра 22a","lat":44.761309,"lon":20.548861,"phones":["605004015"],"since":"2026-11-24"}
 {"id":"n14174939401","name":"Žarvel Vet","street":"Milosa Crnjanskog 43","lat":45.617455,"lon":20.050199,"hours":"Mo-Fr 09:00-19:00; Sa 09:00-14:00","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n14350385001","name":"Vet Planet","street":"Тошин бунар 128","postcode":"11000","lat":44.832107,"lon":20.400081,"phones":["653565664","117707227"],"site":"https://vetti-group.rs/","siteFrom":"osm","hours":"24/7","hoursFrom":"osm","since":"2026-11-24"}
@@ -100,9 +100,9 @@
 {"id":"n5013922464","name":"Veterinarska ambulanta","street":"Светосавска 70","postcode":"22304","city":"Нови Бановци","lat":44.958546,"lon":20.280623,"since":"2026-11-24"}
 {"id":"n5310930623","name":"Ветеринарска станица Таурус","street":"Елемирски друм","postcode":"23000","lat":45.392489,"lon":20.373793,"since":"2026-11-24"}
 {"id":"n5511344529","lat":44.064697,"lon":22.100323,"since":"2026-11-24"}
-{"id":"n6143574089","name":"Ветеринарска амбуланта Ивавет","lat":44.770398,"lon":20.465179,"site":"https://ivavet.com","siteFrom":"osm","hours":"Mo-Fr 09:00-19:00; Sa 10:00-15:00","hoursFrom":"structured","hoursUrl":"https://ivavet.com","hoursHash":"d02d9bf2649235f7","hoursChecked":"2026-11-24","since":"2026-11-24"}
+{"id":"n6143574089","name":"Ветеринарска амбуланта Ивавет","lat":44.770398,"lon":20.465179,"site":"https://ivavet.com","siteFrom":"osm","hours":"Mo-Fr 09:00-19:00; Sa 10:00-15:00","hoursFrom":"structured","hoursUrl":"https://ivavet.com","hoursHash":"d02d9bf2649235f7","hoursChecked":"2026-12-04","since":"2026-11-24"}
 {"id":"n6143687342","name":"Ветеринарска амбуланта Беца","street":"Генерала Саве Грујића 2","lat":44.776171,"lon":20.461988,"hours":"Mo-Fr 10:00-18:00; Sa 10:00-14:00; Su 11:00-14:00","hoursFrom":"osm","since":"2026-11-24"}
-{"id":"n6145525946","name":"Pet Vet Care","lat":44.775017,"lon":20.458512,"site":"https://petvetcare.rs/","siteFrom":"osm","hours":"Mo-Fr 09:00-21:00; Sa-Su 10:00-20:00","hoursFrom":"ai","hoursUrl":"https://petvetcare.rs/","hoursHash":"29a9be98b2ca81c7","hoursChecked":"2026-11-24","since":"2026-11-24"}
+{"id":"n6145525946","name":"Pet Vet Care","lat":44.775017,"lon":20.458512,"site":"https://petvetcare.rs/","siteFrom":"osm","hours":"Mo-Fr 09:00-21:00; Sa-Su 10:00-20:00","hoursFrom":"ai","hoursUrl":"https://petvetcare.rs/","hoursHash":"62f23dd6dc89d160","hoursChecked":"2026-12-04","since":"2026-11-24"}
 {"id":"n620032571","lat":44.986816,"lon":20.15924,"since":"2026-11-24"}
 {"id":"n6380092226","name":"Veterinarska ambulanta Šapa","street":"Прешевска 34","lat":44.799697,"lon":20.494248,"phones":["113809675"],"site":"https://sapavet.rs/","siteFrom":"osm","hours":"Mo-Fr 10:00-13:00,17:00-19:00; Sa 10:00-13:00","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n6455543559","lat":45.446706,"lon":20.852351,"since":"2026-11-24"}
@@ -116,7 +116,7 @@
 {"id":"n7555783566","name":"Басна","street":"Фрушкогорска 12","lat":45.243069,"lon":19.847147,"phones":["212704566"],"hours":"Mo-Fr 09:00-20:00; Sa 09:00-12:00,17:00-19:00; Su 10:00-12:00","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n7644432271","name":"Veterinarska apoteka","lat":44.076062,"lon":22.100923,"since":"2026-11-24"}
 {"id":"n7667640243","name":"Плутон","lat":44.804677,"lon":20.474924,"since":"2026-11-24"}
-{"id":"n7834497264","name":"A-Z Vet","street":"Јурија Гагарина 22l","postcode":"11073","city":"Београд","lat":44.805403,"lon":20.399745,"since":"2026-11-24"}
+{"id":"n7834497264","name":"A-Z Vet","street":"Јурија Гагарина 22l","postcode":"11073","city":"Београд","lat":44.805403,"lon":20.399745,"phones":["692726350"],"hours":"Mo-Fr 09:00-19:00; Sa 10:00-13:00","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n7917548919","name":"ПомПомВет","lat":44.863289,"lon":20.639842,"since":"2026-11-24"}
 {"id":"n8065239995","name":"Ветеринарска амбуланта Др Дејан","lat":43.584068,"lon":21.318459,"since":"2026-11-24"}
 {"id":"n8381770844","name":"Primus Veterinus","street":"Задружна 5","city":"Омољица","lat":44.75659,"lon":20.737577,"since":"2026-11-24"}

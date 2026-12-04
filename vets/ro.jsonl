@@ -103,7 +103,7 @@
 {"id":"n12597853763","name":"VetCare","lat":47.161775,"lon":27.60761,"since":"2026-11-24"}
 {"id":"n12625868491","name":"Regele Leu Cabinet Veterinar","street":"Strada Cometei 15","postcode":"400493","city":"Cluj-Napoca","lat":46.753005,"lon":23.593479,"phones":["743510638"],"site":"https://www.regeleleu.vet/","siteFrom":"osm","hours":"Mo- Su 09:00-20:00","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n12691038469","lat":47.410479,"lon":23.180553,"since":"2026-11-24"}
-{"id":"n12739509704","name":"Akama Vet","street":"Strada Săcelelor 10","city":"Brașov","lat":45.643699,"lon":25.625652,"site":"https://akamavet.ro/","siteFrom":"osm","hours":"Mo-Fr 09:00-20:00; Sa-Su 09:00-15:00","hoursFrom":"ai","hoursUrl":"https://akamavet.ro/","hoursHash":"1f1bf054aa9f81c5","hoursChecked":"2026-11-24","since":"2026-11-24"}
+{"id":"n12739509704","name":"Akama Vet","street":"Strada Săcelelor 10","city":"Brașov","lat":45.643699,"lon":25.625652,"site":"https://akamavet.ro/","siteFrom":"osm","hours":"Mo-Fr 09:00-20:00; Sa-Su 09:00-15:00","hoursFrom":"ai","hoursUrl":"https://akamavet.ro/","hoursHash":"1f1bf054aa9f81c5","hoursChecked":"2026-12-04","since":"2026-11-24"}
 {"id":"n12803457398","name":"VetConsult","street":"Bulevardul Nicolae Titulescu 43","lat":46.769339,"lon":23.60862,"since":"2026-11-24"}
 {"id":"n12827060998","name":"Dodo Vet","lat":45.757918,"lon":21.20819,"hours":"Mo-Fr 10:00-18:00; Sa 09:00-12:00","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n12994448405","name":"Angels Vet","street":"Șoseaua Olteniței 218","city":"București","lat":44.392127,"lon":26.123844,"hours":"Mo-Fr 09:00-20:00; Sa 09:00-15:00; Su 09:00-14:00","hoursFrom":"osm","since":"2026-11-24"}
@@ -154,7 +154,7 @@
 {"id":"n13912986170","name":"Dr. Căpitănescu Octavian","lat":44.640985,"lon":22.648574,"since":"2026-11-24"}
 {"id":"n13931590902","name":"2vet","lat":46.22547,"lon":24.794981,"since":"2026-11-24"}
 {"id":"n13986185148","name":"Premium Vet","lat":44.177862,"lon":28.638439,"since":"2026-11-24"}
-{"id":"n14001056969","name":"Footprints of Joy","lat":44.30823,"lon":28.028505,"phones":["241235081"],"site":"https://www.footprintsofjoy.eu/en/","siteFrom":"osm","hours":"Mo-Fr 09:00-17:00","hoursFrom":"ai","hoursUrl":"https://www.footprintsofjoy.eu/en/","hoursHash":"387549be822f3c53","hoursChecked":"2026-11-24","since":"2026-11-24"}
+{"id":"n14001056969","name":"Footprints of Joy","lat":44.30823,"lon":28.028505,"phones":["241235081"],"site":"https://www.footprintsofjoy.eu/en/","siteFrom":"osm","hours":"Mo-Fr 09:00-17:00","hoursFrom":"ai","hoursUrl":"https://www.footprintsofjoy.eu/en/","hoursHash":"387549be822f3c53","hoursChecked":"2026-12-04","since":"2026-11-24"}
 {"id":"n14039594606","name":"Fauna Vet","street":"Strada Progresului 16","postcode":"336100","city":"Uricani","lat":45.332171,"lon":23.124179,"since":"2026-11-24"}
 {"id":"n1404440788","name":"Veterinar Ipotești","lat":47.625534,"lon":26.276346,"since":"2026-11-24"}
 {"id":"n14078536502","name":"Zetavet","lat":46.374835,"lon":25.353119,"since":"2026-11-24"}
@@ -175,6 +175,7 @@
 {"id":"n14385360901","name":"UrsuVet - Cabinet veterinar","street":"Strada Zmeurei 3","lat":44.425452,"lon":24.368659,"phones":["731512580"],"site":"https://www.facebook.com/cabinet.veterinar.ursuvet/","siteFrom":"osm","hours":"Mo-Fr 08:00-12:00, 16:00-18:00","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n14387124601","name":"Farmacie/alimentara veterinara","lat":46.62829,"lon":27.728077,"since":"2026-11-24"}
 {"id":"n14387154902","name":"Farmacie/alimentara veterinara","lat":46.628221,"lon":27.727498,"since":"2026-11-24"}
+{"id":"n14415800255","name":"Clinica Veterinară Link-Vet","street":"Șoseaua Pantelimon 359","postcode":"021624","city":"București","lat":44.44115,"lon":26.181223,"phones":["212558516"],"site":"https://linkvet.ro/","siteFrom":"osm","hours":"Mo-Fr 10:00-18:00; Sa 10:00-14:00; Su off","hoursFrom":"osm","since":"2026-12-04"}
 {"id":"n1471103564","name":"Dispensarul Veterinar","lat":44.885961,"lon":26.516406,"since":"2026-11-24"}
 {"id":"n1503633684","name":"Colegiul medicilor veterinari","lat":44.868465,"lon":24.885044,"since":"2026-11-24"}
 {"id":"n1503633689","name":"Cabinet veterinar","lat":44.868721,"lon":24.885338,"since":"2026-11-24"}
@@ -201,7 +202,7 @@
 {"id":"n2390451077","lat":46.967168,"lon":27.723492,"since":"2026-11-24"}
 {"id":"n2405146744","street":"Strada Sălcetului","lat":44.398094,"lon":26.099867,"since":"2026-11-24"}
 {"id":"n2447791703","lat":47.13966,"lon":27.577572,"since":"2026-11-24"}
-{"id":"n2452335425","name":"Cabinet Veterinar","city":"București","lat":44.418707,"lon":26.023666,"phones":["214991101","723708817"],"site":"https://www.medicalvet.ro/","siteFrom":"osm","hours":"Mo-Fr 08:00-22:00; Sa-Su 08:00-20:00; Mo-Fr 08:00-22:00; Sa 08:00-18:00; Su 08:00-16:00; Mo-Fr 08:00-22:00; Sa 08:00-18:00; Su 08:00-16:00","hoursFrom":"structured","hoursUrl":"https://www.medicalvet.ro/","hoursHash":"fb87a8d4daeb4670","hoursChecked":"2026-11-24","since":"2026-11-24"}
+{"id":"n2452335425","name":"Cabinet Veterinar","city":"București","lat":44.418707,"lon":26.023666,"phones":["214991101","723708817"],"site":"https://www.medicalvet.ro/","siteFrom":"osm","hours":"Mo-Fr 08:00-22:00; Sa-Su 08:00-20:00; Mo-Fr 08:00-22:00; Sa 08:00-18:00; Su 08:00-16:00; Mo-Fr 08:00-22:00; Sa 08:00-18:00; Su 08:00-16:00","hoursFrom":"structured","hoursUrl":"https://www.medicalvet.ro/","hoursHash":"fb87a8d4daeb4670","hoursChecked":"2026-12-04","since":"2026-11-24"}
 {"id":"n2496458256","name":"Clinică Veterinară","lat":44.458892,"lon":26.095918,"since":"2026-11-24"}
 {"id":"n2613388061","name":"Cabinet Veterinar Crisdan-Vet","street":"Strada Bucegi 39","city":"Lugoj","lat":45.686299,"lon":21.898418,"since":"2026-11-24"}
 {"id":"n2637716426","name":"Centrul Veterinar Domenii","city":"București","lat":44.465028,"lon":26.068964,"hours":"Mo-Fr 09:30-21:00; Sa,Su 09:30-16:30","hoursFrom":"osm","since":"2026-11-24"}
@@ -256,7 +257,7 @@
 {"id":"n4437372597","name":"Cabinet Veterinar Mitreni","lat":44.171668,"lon":26.607776,"since":"2026-11-24"}
 {"id":"n4443220349","name":"Centrul de Reabilitare a Animalelor Luana","street":"Strada Cezar Bolliac 12","postcode":"031749","city":"București","lat":44.429894,"lon":26.127133,"phones":["314263411"],"site":"https://visulluanei.org/","siteFrom":"osm","since":"2026-11-24"}
 {"id":"n4462744189","name":"Isravet","street":"Bulevardul Basarabia 28","city":"București","lat":44.431648,"lon":26.142547,"phones":["213205519"],"site":"https://www.isravet.ro/","siteFrom":"osm","hours":"Mo-Fr 10:00-20:00; Sa-Su 10:00-16:00","hoursFrom":"osm","since":"2026-11-24"}
-{"id":"n4524505589","name":"Cromavet","street":"Strada Siretului 20","lat":46.778748,"lon":23.62713,"phones":["753368385"],"site":"https://www.cromavet.ro/","siteFrom":"osm","hours":"Mo-Fr 10:00-18:00; Sa 08:30-14:00","hoursFrom":"ai","hoursUrl":"https://www.cromavet.ro/","hoursHash":"727fdade5ab191c7","hoursChecked":"2026-11-24","since":"2026-11-24"}
+{"id":"n4524505589","name":"Cromavet","street":"Strada Siretului 20","lat":46.778748,"lon":23.62713,"phones":["753368385"],"site":"https://www.cromavet.ro/","siteFrom":"osm","hours":"Mo-Fr 10:00-18:00; Sa 08:30-14:00","hoursFrom":"ai","hoursUrl":"https://www.cromavet.ro/","hoursHash":"727fdade5ab191c7","hoursChecked":"2026-12-04","since":"2026-11-24"}
 {"id":"n4579261793","lat":47.21695,"lon":22.032654,"since":"2026-11-24"}
 {"id":"n4588514488","name":"Cabinet veterinar","lat":46.805381,"lon":25.490919,"since":"2026-11-24"}
 {"id":"n4588665495","lat":47.123024,"lon":27.622155,"since":"2026-11-24"}
@@ -277,7 +278,7 @@
 {"id":"n5139025830","name":"Daisy Vet","street":"Bulevardul Ficusului 10C","postcode":"013974","city":"București","lat":44.489698,"lon":26.084907,"since":"2026-11-24"}
 {"id":"n5153568495","name":"Farmacie Veterinară","lat":46.784028,"lon":23.588921,"since":"2026-11-24"}
 {"id":"n5252163456","name":"Di-Pet Centrum","lat":44.452527,"lon":26.049788,"hours":"Mo-Fr 09:00-19:00; Sa 09:00-17:00; Su 09:00-16:00","hoursFrom":"osm","since":"2026-11-24"}
-{"id":"n5273869422","name":"Help Vet Medical","lat":44.200398,"lon":28.629583,"phones":["761738555"],"site":"https://helpvetconstanta.ro/","siteFrom":"osm","hours":"Mo-Fr 09:00-17:00; Sa 09:00-12:00","hoursFrom":"ai","hoursUrl":"https://helpvetconstanta.ro/","hoursHash":"2bd395ddc285639d","hoursChecked":"2026-11-24","since":"2026-11-24"}
+{"id":"n5273869422","name":"Help Vet Medical","lat":44.200398,"lon":28.629583,"phones":["761738555"],"site":"https://helpvetconstanta.ro/","siteFrom":"osm","hours":"Mo-Fr 09:00-17:00; Sa 09:00-12:00","hoursFrom":"ai","hoursUrl":"https://helpvetconstanta.ro/","hoursHash":"2bd395ddc285639d","hoursChecked":"2026-12-04","since":"2026-11-24"}
 {"id":"n530715219","name":"Pro Vet","lat":47.157921,"lon":27.593239,"since":"2026-11-24"}
 {"id":"n5308552021","name":"Hera's Vet","street":"Bulevardul Bucureștii Noi 68","postcode":"70000","city":"București","lat":44.486317,"lon":26.039115,"since":"2026-11-24"}
 {"id":"n5445826753","name":"Cabinet Medical Veterinar Individual","street":"Bulevardul Unirii Bloc 28B, Apartament 4, Parter","postcode":"120006","city":"Buzău","lat":45.162039,"lon":26.8156,"phones":["745094973"],"hours":"Mo-Fr 10:00-16:00","hoursFrom":"osm","since":"2026-11-24"}
@@ -298,8 +299,8 @@
 {"id":"n599019565","name":"Speed Vet","street":"Drumul Taberei 22","postcode":"061544","city":"București","lat":44.425001,"lon":26.047572,"phones":["371306308"],"hours":"Mo-Su 09:00-21:00; Sa 10:00-14:00; Su closed","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n6053546328","lat":45.872271,"lon":22.905028,"since":"2026-11-24"}
 {"id":"n6264862460","name":"cabinet","street":"Strada Școlii","lat":44.493047,"lon":26.196319,"since":"2026-11-24"}
-{"id":"n6330547698","name":"Elite Vet","street":"Strada Principală 45","postcode":"707317","city":"Valea Adâncă","lat":47.121078,"lon":27.554655,"site":"https://elite-vet.ro/","siteFrom":"osm","hours":"Mo-Fr 09:00-17:00; Sa 09:00-14:00","hoursFrom":"structured","hoursUrl":"https://elite-vet.ro/","hoursHash":"34dbc852382fcd04","hoursChecked":"2026-11-24","emergency":"on_call","emergencyChecked":"2026-11-24","since":"2026-11-24"}
-{"id":"n6337585053","lat":46.749884,"lon":23.605972,"site":"https://www.homeovet.ro/","siteFrom":"osm","hours":"Mo-Fr 10:00-18:00","hoursFrom":"ai","hoursUrl":"https://www.homeovet.ro/","hoursHash":"c0fe786832e90a42","hoursChecked":"2026-11-24","since":"2026-11-24"}
+{"id":"n6330547698","name":"Elite Vet","street":"Strada Principală 45","postcode":"707317","city":"Valea Adâncă","lat":47.121078,"lon":27.554655,"site":"https://elite-vet.ro/","siteFrom":"osm","hours":"Mo-Fr 09:00-17:00; Sa 09:00-14:00","hoursFrom":"structured","hoursUrl":"https://elite-vet.ro/","hoursHash":"34dbc852382fcd04","hoursChecked":"2026-12-04","emergency":"on_call","emergencyChecked":"2026-12-04","since":"2026-11-24"}
+{"id":"n6337585053","lat":46.749884,"lon":23.605972,"site":"https://www.homeovet.ro/","siteFrom":"osm","hours":"Mo-Fr 10:00-18:00","hoursFrom":"ai","hoursUrl":"https://www.homeovet.ro/","hoursHash":"c0fe786832e90a42","hoursChecked":"2026-12-04","since":"2026-11-24"}
 {"id":"n6344752953","name":"Dr. Revnic Cristian","lat":46.679892,"lon":23.732878,"since":"2026-11-24"}
 {"id":"n6354294186","name":"Clinica veterinară Calvaria","lat":46.760893,"lon":23.556166,"hours":"Mo-Fr 10:00-20:00; Sa 10:00-16:00; PH closed","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n6358025776","name":"Trivet","lat":46.765869,"lon":23.604567,"since":"2026-11-24"}
@@ -329,11 +330,11 @@
 {"id":"n703837773","name":"Centrovet","lat":44.422727,"lon":26.131307,"since":"2026-11-24"}
 {"id":"n7122597725","name":"BalkaniVet","street":"Strada Stoian Militaru 14","postcode":"040716","city":"București","lat":44.398846,"lon":26.104945,"phones":["213320171"],"since":"2026-11-24"}
 {"id":"n7397414551","name":"Vivavet","lat":45.726475,"lon":21.203242,"since":"2026-11-24"}
-{"id":"n7428815061","name":"Prietenii cu blăniță","street":"Strada Brăilei 82","postcode":"800098","city":"Galați","lat":45.430887,"lon":28.044782,"phones":["752111929"],"site":"https://prieteniicublanita.ro","siteFrom":"osm","hours":"Mo-Fr 10:00-18:00; Sa 10:00-13:00","hoursFrom":"ai","hoursUrl":"https://prieteniicublanita.ro","hoursHash":"1093f90524d08508","hoursChecked":"2026-11-24","emergency":"on_call","emergencyChecked":"2026-11-24","since":"2026-11-24"}
+{"id":"n7428815061","name":"Prietenii cu blăniță","street":"Strada Brăilei 82","postcode":"800098","city":"Galați","lat":45.430887,"lon":28.044782,"phones":["752111929"],"site":"https://prieteniicublanita.ro","siteFrom":"osm","hours":"Mo-Fr 10:00-18:00; Sa 10:00-13:00","hoursFrom":"ai","hoursUrl":"https://prieteniicublanita.ro","hoursHash":"1093f90524d08508","hoursChecked":"2026-12-04","emergency":"on_call","emergencyChecked":"2026-12-04","since":"2026-11-24"}
 {"id":"n764845758","name":"Ovidius Impex vet","lat":47.152422,"lon":27.567603,"since":"2026-11-24"}
 {"id":"n7687143581","name":"Cabinet Veterinar Sohodol","lat":46.336638,"lon":23.01053,"since":"2026-11-24"}
 {"id":"n7739200388","name":"Cabinet Veterinar","lat":43.808327,"lon":28.579722,"since":"2026-11-24"}
-{"id":"n7944297844","name":"Centrul de Reabilitare a Animalelor Salbatice Luana","city":"Popești-Leordeni","lat":44.391467,"lon":26.188198,"phones":["748395859"],"site":"https://visulluanei.org/","siteFrom":"osm","hours":"Mo-Su 10:00-16:00","hoursFrom":"ai","hoursUrl":"https://visulluanei.org/","hoursHash":"8324b861b51ab773","hoursChecked":"2026-11-24","since":"2026-11-24"}
+{"id":"n7944297844","name":"Centrul de Reabilitare a Animalelor Salbatice Luana","city":"Popești-Leordeni","lat":44.391467,"lon":26.188198,"phones":["748395859"],"site":"https://visulluanei.org/","siteFrom":"osm","hours":"Mo-Su 10:00-16:00","hoursFrom":"ai","hoursUrl":"https://visulluanei.org/","hoursHash":"8324b861b51ab773","hoursChecked":"2026-12-04","since":"2026-11-24"}
 {"id":"n8282205218","name":"Salon canin Sara","street":"Strada Călărașilor 18","lat":46.197472,"lon":21.299969,"hours":"Mo-Fr 10:00-19:00","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n8283811501","lat":45.038476,"lon":23.269992,"since":"2026-11-24"}
 {"id":"n8306342617","name":"Atogold House Vet","street":"Strada Poetului 16","lat":46.200832,"lon":21.299353,"since":"2026-11-24"}
@@ -343,7 +344,7 @@
 {"id":"n8518155817","name":"Genvet","street":"Strada Fulgerului 25","lat":46.196733,"lon":21.303375,"phones":["749033511"],"hours":"Mo-Fr 08:00-18:00; Sa 10:00-13:00","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n8533421803","name":"Pet Stuff","street":"Strada Dezrobirii 15","postcode":"060981","city":"București","lat":44.435878,"lon":26.021141,"phones":["214345370"],"site":"https://pet-stuff.ro/","siteFrom":"osm","hours":"Mo-Su,PH 00:00-18:00+","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"n8564400817","name":"Cabinet medical veterinar","street":"Strada Ștefan Tenețchi","lat":46.209022,"lon":21.270767,"since":"2026-11-24"}
-{"id":"n8628418261","name":"Prietenii cu blăniță","lat":45.4456,"lon":28.054522,"phones":["752111929"],"site":"https://prieteniicublanita.ro/","siteFrom":"osm","hours":"Mo-Fr 10:00-18:00; Sa 10:00-13:00","hoursFrom":"ai","hoursUrl":"https://prieteniicublanita.ro/","hoursHash":"1093f90524d08508","hoursChecked":"2026-11-24","emergency":"on_call","emergencyChecked":"2026-11-24","since":"2026-11-24"}
+{"id":"n8628418261","name":"Prietenii cu blăniță","lat":45.4456,"lon":28.054522,"phones":["752111929"],"site":"https://prieteniicublanita.ro/","siteFrom":"osm","hours":"Mo-Fr 10:00-18:00; Sa 10:00-13:00","hoursFrom":"ai","hoursUrl":"https://prieteniicublanita.ro/","hoursHash":"1093f90524d08508","hoursChecked":"2026-12-04","emergency":"on_call","emergencyChecked":"2026-12-04","since":"2026-11-24"}
 {"id":"n8647746217","name":"Vetagrica","street":"Calea Aurel Vlaicu","lat":46.199502,"lon":21.295348,"since":"2026-11-24"}
 {"id":"n8652016520","name":"Farmacie veterinara","street":"Calea Aurel Vlaicu","lat":46.194683,"lon":21.301311,"since":"2026-11-24"}
 {"id":"n8730206564","name":"NIEGO FARMACIE VETERINARA","city":"Slatina","lat":44.428956,"lon":24.373794,"since":"2026-11-24"}
@@ -414,7 +415,7 @@
 {"id":"w225549853","name":"Cabinet Veterinar","lat":45.207643,"lon":27.055653,"since":"2026-11-24"}
 {"id":"w247331385","name":"Pet Home","lat":44.460546,"lon":26.078164,"site":"http://pethome.ro/","siteFrom":"osm","hours":"Mo-Fr 10:00-19:00; Sa 10:00-15:00; Su closed","hoursFrom":"osm","since":"2026-11-24"}
 {"id":"w250230599","name":"Cabinet Veterinar","city":"Brezoi","lat":45.344506,"lon":24.24432,"since":"2026-11-24"}
-{"id":"w253036783","name":"Clinica Veterinara Vetcon","lat":45.782311,"lon":24.167852,"phones":["761663577"],"site":"https://clinica.vetcon.ro/","siteFrom":"osm","hours":"Mo-Fr 08:00-18:00; Sa 08:00-11:00","hoursFrom":"ai","hoursUrl":"https://clinica.vetcon.ro/","hoursHash":"7967a32d597390e6","hoursChecked":"2026-11-24","since":"2026-11-24"}
+{"id":"w253036783","name":"Clinica Veterinara Vetcon","lat":45.782311,"lon":24.167852,"phones":["761663577"],"site":"https://clinica.vetcon.ro/","siteFrom":"osm","hours":"Mo-Fr 08:00-18:00; Sa 08:00-11:00","hoursFrom":"ai","hoursUrl":"https://clinica.vetcon.ro/","hoursHash":"7967a32d597390e6","hoursChecked":"2026-12-04","since":"2026-11-24"}
 {"id":"w259038386","name":"Șoșon","lat":44.53505,"lon":26.068147,"since":"2026-11-24"}
 {"id":"w286816795","name":"IDISVET","street":"Strada Straja 6F","postcode":"040864","city":"București","lat":44.385988,"lon":26.099195,"phones":["760607293"],"site":"http://www.idisvet.ro/","siteFrom":"osm","since":"2026-11-24"}
 {"id":"w289045642","lat":46.717204,"lon":25.595826,"since":"2026-11-24"}
