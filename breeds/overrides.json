@@ -6,7 +6,8 @@
     "81": "Q38055",
     "82": "Q13631411",
     "247": "Q37904",
-    "367": "Q6865130"
+    "367": "Q6865130",
+    "368": "Q326532"
   },
   "names": {
     "fci-5": {"ro":"Cocker spaniel englez","el":"Αγγλικό Κόκερ Σπάνιελ","sl":"Angleški koker španjel","lt":"Anglų kokerspanielis","lv":"Angļu kokerspaniels","sq":"Koker spaniel anglez"},
@@ -20,6 +21,7 @@
     "fci-60": {"nl":"Zwitserse Niederlaufhund"},
     "fci-61": {"lv":"Senbernārs"},
     "fci-76": {"sl":"Staffordshirski bulterier"},
+    "fci-89": {"en":"Ibizan Hound","de":"Podenco Ibicenco"},
     "fci-97": {"nl":"Duitse Spits"},
     "fci-101": {"lt":"Prancūzų buldogas","sq":"Buldog francez"},
     "fci-105": {"it":"Barbet"},
